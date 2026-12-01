@@ -50,3 +50,10 @@ mods/<id>/*.iobmod         # the installable pack
 ```
 
 GitHub's per-file limit is 100 MB. The game's import limit is 48 MB. Larger packs should go on a GitHub Release, not in the tree.
+
+## Note on the pack files
+
+`index.json` and each pack's `mod.json` are in this repo. The `.iobmod` files and `cover.png` images are prepared and validated, but they could not be pushed in this first commit because the GitHub connector used here only accepts text files (not binaries).
+
+Until those files are added, download the packs from the Discord threads linked above, or ask Emil for the files. Both packs are under GitHub's 100 MB per-file limit and under the game's 48 MB import limit.
+
