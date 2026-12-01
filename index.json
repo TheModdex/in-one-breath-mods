@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "generated": "2026-12-01T19:59:19.432255+01:00",
+  "gameMin": "50.4.33",
+  "mods": [
+    {
+      "id": "milks-characters",
+      "name": "Milk's Characters",
+      "author": "Evil Milk",
+      "authorDiscord": "xerorez_official",
+      "version": "2026.11.29",
+      "gameMin": "50.4.33",
+      "description": "Some of my OCs put into the game. Characters: Madison (19, college student) and Donna (25, store clerk). Locations: Madison's Apartment, Fart-Mart, Donna's Home, G.G.U. Courtyard, and a Warehouse (empty, music only).",
+      "tags": [
+        "dating",
+        "living-chair",
+        "rooms"
+      ],
+      "girls": [
+        "Madison",
+        "Donna"
+      ],
+      "rooms": [
+        "Madison's Apartment",
+        "Fart-Mart",
+        "Donna's Home",
+        "G.G.U. Courtyard",
+        "Warehouse"
+      ],
+      "cover": "mods/milks-characters/cover.png",
+      "file": "mods/milks-characters/milk_s_characters.iobmod",
+      "sha256": "e95fc823c604c1f920a9cfad8b1f4d1b8f8101500352f4f550c436ddd3f319c9",
+      "size": 45271317,
+      "source": "https://discord.com/channels/1568321933768921212/1574328041373565028"
+    },
+    {
+      "id": "mandy",
+      "name": "Mandy",
+      "author": "Spooky Secret",
+      "authorDiscord": "spookycreature21",
+      "version": "1",
+      "gameMin": "50.4.33",
+      "description": "Adds a zombie girl to the game. The author called this pack far from finished.",
+      "tags": [
+        "dating",
+        "living-chair",
+        "rooms",
+        "zombie"
+      ],
+      "girls": [
+        "Mandy"
+      ],
+      "rooms": [
+        "Mandy's crypt"
+      ],
+      "cover": "mods/mandy/cover.png",
+      "file": "mods/mandy/mandy_1.iobmod",
+      "sha256": "dc24325163e287fd72c741e395a445fa98e736d2ce32e5a8e4704d9f65485358",
+      "size": 15371475,
+      "source": "https://discord.com/channels/1568321933768921212/1575258394368016464"
+    }
+  ]
+}
