@@ -45,8 +45,10 @@ If a pack is broken, the game imports it disabled and shows the error. Official 
 ```
 index.json                 # schema version 1, list of all mods for the game to fetch later
 mods/<id>/mod.json         # id, name, author, version, gameMin, description, tags, girls, cover, sha256, size
-mods/<id>/cover.png        # from the pack cover if present, otherwise a portrait or promo picture
+mods/<id>/cover.png        # upper-body / face crop (the in-game card is a wide banner)
 mods/<id>/*.iobmod         # the installable pack
 ```
+
+Covers should show the character's face. The Online mods card is a short, wide banner and will crop a full-body picture. Optional `focus` in `mod.json` and `index.json` (for example `"50% 20%"` or `{ "x": 50, "y": 20 }`) sets where the card keeps the image, so the face stays in frame.
 
 GitHub's per-file limit is 100 MB. The game's import limit is 48 MB. Larger packs should go on a GitHub Release, not in the tree.
