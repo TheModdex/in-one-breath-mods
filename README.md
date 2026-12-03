@@ -24,12 +24,14 @@ If a pack is broken, the game imports it disabled and shows the error. Official 
 
 ### Milk's Characters
 - Author: **Evil Milk** (`xerorez_official`)
-- Version: `2026.11.29` (date of the latest Discord upload; the pack itself has no version field)
-- Girls: Madison (19), Donna (25)
+- Version: `2026.12.03` (date of the latest Discord upload; the pack itself has no version field)
+- Girls: Madison (19), Donna (25), Aimi (19)
 - Rooms: Madison's Apartment, Fart-Mart, Donna's Home, G.G.U. Courtyard, Warehouse
-- File: [`mods/milks-characters/milk_s_characters.iobmod`](mods/milks-characters/milk_s_characters.iobmod) (43.2 MB)
+- File: [`mods/milks-characters/milk_s_characters.iobmod`](mods/milks-characters/milk_s_characters.iobmod) (45.8 MB)
 - Source: [Milk's Characters thread](https://discord.com/channels/1568321933768921212/1574328041373565028)
 - Music in this pack is from: https://www.looperman.com/users/loops/3315737
+
+**Updated (2026-12-03):** New pack from Evil Milk's Discord thread (16:13 Europe/Warsaw). Adds Aimi (19, mysterious girl) at the Warehouse; adds daily schedules for Madison, Donna and Aimi; removes Donna's custom fart sounds to stay under the pack size limit; adjusts some dialogue; fixes blinking images that used the wrong picture. Pack sha256 `da82ca1059c720b1e392910432711c86d2aa4fc58cb381b415f3d95abbdc1000`.
 
 ### Mandy
 - Author: **Spooky Secret** (`spookycreature21`) — the pack's author field was empty, so this credit is from the Discord post
