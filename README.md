@@ -44,12 +44,14 @@ If a pack is broken, the game imports it disabled and shows the error. Official 
 
 ### Ruby mod
 - Author: **zerobi** (`zer0bi7992`)
-- Version: `2026.12.04` (date of the Discord upload; the pack itself has no version field)
+- Version: `2026.12.04.2` (date of the latest Discord upload, with a .2 suffix because the first upload was the same day; the pack itself has no version field)
 - Girls: Ruby (23)
 - Rooms: Ruby's Studio
 - File: [`mods/ruby/ruby_mod.iobmod`](mods/ruby/ruby_mod.iobmod) (6.6 MB)
 - Source: [Ruby mod thread](https://discord.com/channels/1568321933768921212/1578253877076304013)
 - The author described this as their first mod, with more outfits, rooms, dialogue, and sprite fixes planned.
+
+**Updated (2026-12-04):** New pack from zerobi's Discord thread (07:20 Europe/Warsaw), posted as `ruby_mod_1.2.iobmod`. Revises greetings and the Gaming Sesh minigame (renamed from Game/Goon Sesh): unlocks earlier, longer session, three events instead of one, retuned choices, and a sanity meter. Fixes a typo in a talk line; slightly lowers Ruby's smell. Pack sha256 `0c64fbb49c2cd653d1422126b91384cbab9e493b672c6a6553a7651c921728be`.
 
 ## Layout
 

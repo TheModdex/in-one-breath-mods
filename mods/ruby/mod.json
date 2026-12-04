@@ -4,7 +4,7 @@
   "name": "Ruby mod",
   "author": "zerobi",
   "authorDiscord": "zer0bi7992",
-  "version": "2026.12.04",
+  "version": "2026.12.04.2",
   "gameMin": "50.4.33",
   "format": "iobmod-1",
   "description": "Adds Ruby, an unemployed gooner who's a superfan of In One Breath. Characters: Ruby (23). Locations: Ruby's Studio. Includes a weekly schedule, one minigame, and nude facesitting sprites. The author called this their first mod and listed more outfits, rooms, and dialogue as planned.",
@@ -21,13 +21,13 @@
   ],
   "cover": "mods/ruby/cover.png",
   "file": "ruby_mod.iobmod",
-  "sha256": "4a765ba6fcc2a78dd91ad7e2e11e910fc8ffa16f905ffbd0e275b5da80e4ae2d",
-  "size": 6882755,
+  "sha256": "0c64fbb49c2cd653d1422126b91384cbab9e493b672c6a6553a7651c921728be",
+  "size": 6883613,
   "source": "https://discord.com/channels/1568321933768921212/1578253877076304013",
-  "sourceMessage": "https://discord.com/channels/1568321933768921212/1578253877076304013/1578253877076304013",
-  "releasedAt": "2026-12-04T04:37:26+01:00",
+  "sourceMessage": "https://discord.com/channels/1568321933768921212/1578253877076304013/1578295031725433013",
+  "releasedAt": "2026-12-04T07:20:58+01:00",
   "addedAt": "2026-12-04T04:56:48.046853+01:00",
-  "notes": "Version is the date of the Discord upload (the pack has no version field). Cover is a 3:1 face crop of the pack's own cover (pack_cover_4.jpeg, same image as the Discord post), showing Ruby's face; a crop from the very top only showed her hairline. Girl ages: Ruby 23. The author described this as their first mod, with more content planned.",
+  "notes": "Library version 2026.12.04.2 is the date of the latest Discord upload plus a .2 suffix (the pack has no version field; the Discord file was named ruby_mod_1.2.iobmod). Updated 2026-12-04: revises greetings and the Gaming Sesh minigame (renamed from Game/Goon Sesh; unlocks earlier, longer session, three events instead of one, retuned choices, sanity meter); fixes a typo in a talk line; slightly lowers Ruby's smell. Cover is unchanged (same pack cover as the first upload). Girl ages: Ruby 23.",
   "focus": "50% 50%",
-  "updatedAt": "2026-12-04T04:56:48.046853+01:00"
+  "updatedAt": "2026-12-04T07:23:58.636404+01:00"
 }
