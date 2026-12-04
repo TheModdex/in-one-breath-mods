@@ -68,9 +68,11 @@
      "ts": "2026-12-04T06:20:58.867000+00:00"
     }
    ],
-   "likes": 0,
+   "likes": 1,
    "reactionImg": {},
-   "reactions": {},
+   "reactions": {
+    "❤️": 1
+   },
    "replies": 3,
    "thread": "1578253877076304013",
    "title": "Ruby mod",
@@ -78,5 +80,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-04T06:30:37Z"
+ "updated": "2026-12-04T07:26:39Z"
 }
