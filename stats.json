@@ -21,6 +21,9 @@
     }
    ],
    "likes": 5,
+   "reactionImg": {
+    ":BowHeart:": "https://cdn.discordapp.com/emojis/824794762833166366.gif?size=32"
+   },
    "reactions": {
     ":BowHeart:": 5
    },
@@ -48,6 +51,7 @@
     }
    ],
    "likes": 5,
+   "reactionImg": {},
    "reactions": {
     "❤️": 5
    },
@@ -65,13 +69,14 @@
     }
    ],
    "likes": 0,
+   "reactionImg": {},
    "reactions": {},
-   "replies": 2,
+   "replies": 3,
    "thread": "1578253877076304013",
    "title": "Ruby mod",
    "url": "https://discord.com/channels/1568321933768921212/1578253877076304013"
   }
  },
  "schema": 1,
- "updated": "2026-12-04T06:23:21Z"
+ "updated": "2026-12-04T06:30:37Z"
 }
