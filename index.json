@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-03T16:21:09.332150+01:00",
+  "generated": "2026-12-04T04:56:48.046853+01:00",
   "gameMin": "50.4.33",
   "mods": [
     {
@@ -61,6 +61,32 @@
       "size": 15371475,
       "source": "https://discord.com/channels/1568321933768921212/1575258394368016464",
       "focus": "50% 20%"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby mod",
+      "author": "zerobi",
+      "authorDiscord": "zer0bi7992",
+      "version": "2026.12.04",
+      "gameMin": "50.4.33",
+      "description": "Adds Ruby, an unemployed gooner who's a superfan of In One Breath. Characters: Ruby (23). Locations: Ruby's Studio. Includes a weekly schedule, one minigame, and nude facesitting sprites. The author called this their first mod and listed more outfits, rooms, and dialogue as planned.",
+      "tags": [
+        "dating",
+        "living-chair",
+        "rooms"
+      ],
+      "girls": [
+        "Ruby"
+      ],
+      "rooms": [
+        "Ruby's Studio"
+      ],
+      "cover": "mods/ruby/cover.png",
+      "file": "mods/ruby/ruby_mod.iobmod",
+      "sha256": "4a765ba6fcc2a78dd91ad7e2e11e910fc8ffa16f905ffbd0e275b5da80e4ae2d",
+      "size": 6882755,
+      "source": "https://discord.com/channels/1568321933768921212/1578253877076304013",
+      "focus": "50% 50%"
     }
   ]
 }

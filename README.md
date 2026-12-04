@@ -42,6 +42,15 @@ If a pack is broken, the game imports it disabled and shows the error. Official 
 - Source: [Mandy mod thread](https://discord.com/channels/1568321933768921212/1575258394368016464)
 - The author described this pack as far from finished.
 
+### Ruby mod
+- Author: **zerobi** (`zer0bi7992`)
+- Version: `2026.12.04` (date of the Discord upload; the pack itself has no version field)
+- Girls: Ruby (23)
+- Rooms: Ruby's Studio
+- File: [`mods/ruby/ruby_mod.iobmod`](mods/ruby/ruby_mod.iobmod) (6.6 MB)
+- Source: [Ruby mod thread](https://discord.com/channels/1568321933768921212/1578253877076304013)
+- The author described this as their first mod, with more outfits, rooms, dialogue, and sprite fixes planned.
+
 ## Layout
 
 ```
