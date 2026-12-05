@@ -1,0 +1,32 @@
+{
+  "id": "maya",
+  "packId": "pkg_w9cijnape7",
+  "name": "Maya mod",
+  "author": "flatus",
+  "authorDiscord": "flatus.",
+  "version": "2026.12.05",
+  "gameMin": "50.4.33",
+  "format": "iobmod-1",
+  "description": "Adds Maya, a curious researcher. Characters: Maya (24). Locations: Research Institute (the author called it Maya's laboratory). Includes a weekly schedule and two minigames. The author said the English may sound unnatural because it was translated, and listed more dialogue, costumes, and a possible Japanese version as planned.",
+  "tags": [
+    "dating",
+    "living-chair",
+    "rooms"
+  ],
+  "girls": [
+    "Maya"
+  ],
+  "rooms": [
+    "Research Institute"
+  ],
+  "cover": "mods/maya/cover.png",
+  "file": "maya_mod.iobmod",
+  "sha256": "ef7ac80c80895de2056e0fe37eab74da1dc0855f78669606f469d76b3ad50f26",
+  "size": 14867892,
+  "source": "https://discord.com/channels/1568321933768921212/1578743558800932975",
+  "sourceMessage": "https://discord.com/channels/1568321933768921212/1578743558800932975/1578743660848349365",
+  "releasedAt": "2026-12-05T13:03:40+01:00",
+  "addedAt": "2026-12-05T13:30:37.429063+01:00",
+  "notes": "Library version 2026.12.05 is the date of the Discord upload (the pack has no version field; the Discord file was named maya01.iobmod). Cover is a face-centered 3:1 crop (1590x530) from the pack cutscene m_custom_girl_tiapsa_cs_cs1_fa_6.png (crop y=210, 1199x399, scaled). The portrait the author posted (talk_face_512x512.png, identical to the pack portrait) is 512x512 and too short for a sharp 1590x530 banner. Girl ages: Maya 24.",
+  "focus": "50% 50%"
+}

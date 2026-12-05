@@ -53,6 +53,15 @@ If a pack is broken, the game imports it disabled and shows the error. Official 
 
 **Updated (2026-12-04):** New pack from zerobi's Discord thread (07:20 Europe/Warsaw), posted as `ruby_mod_1.2.iobmod`. Revises greetings and the Gaming Sesh minigame (renamed from Game/Goon Sesh): unlocks earlier, longer session, three events instead of one, retuned choices, and a sanity meter. Fixes a typo in a talk line; slightly lowers Ruby's smell. Pack sha256 `0c64fbb49c2cd653d1422126b91384cbab9e493b672c6a6553a7651c921728be`.
 
+### Maya mod
+- Author: **flatus** (`flatus.`)
+- Version: `2026.12.05` (date of the Discord upload; the pack itself has no version field)
+- Girls: Maya (24)
+- Rooms: Research Institute
+- File: [`mods/maya/maya_mod.iobmod`](mods/maya/maya_mod.iobmod) (14.2 MB)
+- Source: [Maya mod thread](https://discord.com/channels/1568321933768921212/1578743558800932975)
+- Adds a curious researcher with a weekly schedule and two minigames. The author said the English may sound unnatural because it was translated, and listed more dialogue, costumes, and a possible Japanese version as planned.
+
 ## Layout
 
 ```
