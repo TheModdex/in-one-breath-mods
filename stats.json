@@ -35,6 +35,16 @@
   "maya": {
    "comments": [
     {
+     "name": "flatus",
+     "text": "全てはMaeveの意志のもとに",
+     "ts": "2026-12-05T13:04:44.781000+00:00"
+    },
+    {
+     "name": "flatus",
+     "text": "Understood. Thank you.",
+     "ts": "2026-12-05T13:03:32.410000+00:00"
+    },
+    {
      "name": "tam",
      "text": "Sure you can add two separate mods based on language. Yes you can upload in any language you want",
      "ts": "2026-12-05T12:28:07.980000+00:00"
@@ -43,7 +53,7 @@
    "likes": 0,
    "reactionImg": {},
    "reactions": {},
-   "replies": 4,
+   "replies": 6,
    "thread": "1578743558800932975",
    "title": "Maya mod",
    "url": "https://discord.com/channels/1568321933768921212/1578743558800932975"
@@ -96,5 +106,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-05T12:55:44Z"
+ "updated": "2026-12-05T13:19:17Z"
 }
