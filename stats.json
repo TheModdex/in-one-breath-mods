@@ -108,6 +108,11 @@
    "comments": [
     {
      "name": "Milo",
+     "text": "your right, its fixed!",
+     "ts": "2026-12-11T13:35:06.107000+00:00"
+    },
+    {
+     "name": "Milo",
      "text": "yeah mod is broken :(",
      "ts": "2026-12-11T13:15:48.169000+00:00"
     },
@@ -115,11 +120,6 @@
      "name": "Crookedpelt",
      "text": "does Sable actually show up or have i done something wrong?",
      "ts": "2026-12-11T12:55:20.978000+00:00"
-    },
-    {
-     "name": "New Milk",
-     "text": "update my mod",
-     "ts": "2026-12-11T08:13:19.404000+00:00"
     }
    ],
    "likes": 2,
@@ -127,12 +127,12 @@
    "reactions": {
     "😋": 2
    },
-   "replies": 8,
+   "replies": 9,
    "thread": "1580736602660012072",
    "title": "Sable Mod",
    "url": "https://discord.com/channels/1568321933768921212/1580736602660012072"
   }
  },
  "schema": 1,
- "updated": "2026-12-11T13:23:29Z"
+ "updated": "2026-12-11T13:54:48Z"
 }
