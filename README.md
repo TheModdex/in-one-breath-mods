@@ -62,6 +62,15 @@ If a pack is broken, the game imports it disabled and shows the error. Official 
 - Source: [Maya mod thread](https://discord.com/channels/1568321933768921212/1578743558800932975)
 - Adds a curious researcher with a weekly schedule and two minigames. The author said the English may sound unnatural because it was translated, and listed more dialogue, costumes, and a possible Japanese version as planned.
 
+### Sable mod
+- Author: **Evil Milk** (`milk_official`)
+- Version: `2026.12.11` (date of the Discord upload; the pack itself has no version field)
+- Girls: Sable (20)
+- Rooms: none added (Sable stays in the player's apartment all day)
+- File: [`mods/sable/sable_mod.iobmod`](mods/sable/sable_mod.iobmod) (1.9 MB)
+- Source: [Sable Mod thread](https://discord.com/channels/1568321933768921212/1580736602660012072)
+- Adds a weird girl who appeared in your apartment one day and insisted it was hers, with two hold minigames (unlocked at relationship 25, hard variant at 50) and two cutscenes. The author listed custom music for her as planned.
+
 ## Layout
 
 ```

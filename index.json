@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-05T13:30:37.429063+01:00",
+  "generated": "2026-12-11T06:10:10.962450+01:00",
   "gameMin": "50.4.33",
   "mods": [
     {
@@ -112,6 +112,30 @@
       "sha256": "ef7ac80c80895de2056e0fe37eab74da1dc0855f78669606f469d76b3ad50f26",
       "size": 14867892,
       "source": "https://discord.com/channels/1568321933768921212/1578743558800932975",
+      "focus": "50% 50%"
+    },
+    {
+      "id": "sable",
+      "name": "Sable mod",
+      "author": "Evil Milk",
+      "authorDiscord": "milk_official",
+      "version": "2026.12.11",
+      "gameMin": "50.4.33",
+      "description": "Adds Sable, a weird girl who appeared in your apartment one day and insisted you and the apartment were hers now. Characters: Sable (20). Locations: the player's apartment, where she stays all day. Includes two hold minigames (Sable's Seat, unlocked at relationship 25, and a hard variant unlocked at 50) and two cutscenes. The author listed custom music for her as planned.",
+      "tags": [
+        "dating",
+        "living-chair",
+        "rooms"
+      ],
+      "girls": [
+        "Sable"
+      ],
+      "rooms": [],
+      "cover": "mods/sable/cover.png",
+      "file": "mods/sable/sable_mod.iobmod",
+      "sha256": "9248ff9a6b9a924c9ecdade4f471de8fdbf93ea4c92dac4c7fa1e31cbe2d29b4",
+      "size": 1968842,
+      "source": "https://discord.com/channels/1568321933768921212/1580736602660012072",
       "focus": "50% 50%"
     }
   ]
