@@ -107,6 +107,11 @@
   "sable": {
    "comments": [
     {
+     "name": "Milo",
+     "text": "Do not download the file from here you need to use the online version from the menu.",
+     "ts": "2026-12-11T16:00:30.744000+00:00"
+    },
+    {
      "name": "Demu",
      "text": "yes it's switched on, but I cannot see her even while testing the mod. Maybe it's the pics again",
      "ts": "2026-12-11T14:58:23.036000+00:00"
@@ -115,11 +120,6 @@
      "name": "Spenzam",
      "text": "If you edit her schedule, she does appear at the mall, gym, etc... just not in the studio apt",
      "ts": "2026-12-11T14:57:37.547000+00:00"
-    },
-    {
-     "name": "Demu",
-     "text": "I still cannot see her after downloading it again any fixes?",
-     "ts": "2026-12-11T14:55:38.398000+00:00"
     }
    ],
    "likes": 2,
@@ -127,12 +127,12 @@
    "reactions": {
     "😋": 2
    },
-   "replies": 14,
+   "replies": 15,
    "thread": "1580736602660012072",
    "title": "Sable Mod",
    "url": "https://discord.com/channels/1568321933768921212/1580736602660012072"
   }
  },
  "schema": 1,
- "updated": "2026-12-11T15:24:15Z"
+ "updated": "2026-12-11T16:22:17Z"
 }
