@@ -4,7 +4,7 @@
   "name": "Sable mod",
   "author": "Evil Milk",
   "authorDiscord": "milk_official",
-  "version": "2026.12.11",
+  "version": "2026.12.11.2",
   "gameMin": "50.4.33",
   "format": "iobmod-1",
   "description": "Adds Sable, a weird girl who appeared in your apartment one day and insisted you and the apartment were hers now. Characters: Sable (20). Locations: the player's apartment, where she stays all day. Includes two hold minigames (Sable's Seat, unlocked at relationship 25, and a hard variant unlocked at 50) and two cutscenes. The author listed custom music for her as planned.",
@@ -19,12 +19,13 @@
   "rooms": [],
   "cover": "mods/sable/cover.png",
   "file": "sable_mod.iobmod",
-  "sha256": "9248ff9a6b9a924c9ecdade4f471de8fdbf93ea4c92dac4c7fa1e31cbe2d29b4",
-  "size": 1968842,
+  "sha256": "24c4f2bb151c163aca6a69ee1a7b3d25f249d0f86abd4cbabdfcebd214ef9fec",
+  "size": 3305431,
   "source": "https://discord.com/channels/1568321933768921212/1580736602660012072",
-  "sourceMessage": "https://discord.com/channels/1568321933768921212/1580736602660012072/1580736602660012072",
-  "releasedAt": "2026-12-11T01:02:54+01:00",
+  "sourceMessage": "https://discord.com/channels/1568321933768921212/1580736602660012072/1580860018645798942",
+  "releasedAt": "2026-12-11T09:13:19+01:00",
   "addedAt": "2026-12-11T06:10:10.962450+01:00",
-  "notes": "Library version 2026.12.11 is the date of the Discord upload (the pack has no version field; the Discord file was named sable_mod.iobmod). The pack's name field is \"Sable\" and its author field is \"Evil Milk\"; posted from the Discord account milk_official (display name New Milk). The pack defines no custom rooms; Sable lives in the player's apartment (loc \"dom\"). Cover is a face-centered 3:1 crop (1590x530) from the image the author posted in the thread (image_1.jpg, identical pixels to the pack cover; crop x=500..1280, y=0..260, scaled). Girl ages: Sable 20.",
-  "focus": "50% 50%"
+  "notes": "Library version 2026.12.11.2 is the date of the latest Discord upload plus a .2 suffix (the first upload was the same day; the pack has no version field; the Discord file was named sable_mod.iobmod). Updated 2026-12-11: adds Sable's missing pictures (portrait, full-body, sitting and back sprites), which were absent from the first upload, so her images now show in game; also switches her outfit mode from \"player\" to \"single\". The existing cutscene, minigame and cover assets are unchanged, only renumbered inside the pack. The pack's name field is \"Sable\" and its author field is \"Evil Milk\"; posted from the Discord account milk_official (display name New Milk). The pack defines no custom rooms; Sable lives in the player's apartment (loc \"dom\"). Cover is unchanged: a face-centered 3:1 crop (1590x530) from the image the author posted in the thread (image_1.jpg, identical pixels to the pack cover; crop x=500..1280, y=0..260, scaled). Girl ages: Sable 20.",
+  "focus": "50% 50%",
+  "updatedAt": "2026-12-11T09:48:19.283501+01:00"
 }

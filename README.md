@@ -64,12 +64,14 @@ If a pack is broken, the game imports it disabled and shows the error. Official 
 
 ### Sable mod
 - Author: **Evil Milk** (`milk_official`)
-- Version: `2026.12.11` (date of the Discord upload; the pack itself has no version field)
+- Version: `2026.12.11.2` (date of the latest Discord upload, with a .2 suffix because the first upload was the same day; the pack itself has no version field)
 - Girls: Sable (20)
 - Rooms: none added (Sable stays in the player's apartment all day)
-- File: [`mods/sable/sable_mod.iobmod`](mods/sable/sable_mod.iobmod) (1.9 MB)
+- File: [`mods/sable/sable_mod.iobmod`](mods/sable/sable_mod.iobmod) (3.2 MB)
 - Source: [Sable Mod thread](https://discord.com/channels/1568321933768921212/1580736602660012072)
 - Adds a weird girl who appeared in your apartment one day and insisted it was hers, with two hold minigames (unlocked at relationship 25, hard variant at 50) and two cutscenes. The author listed custom music for her as planned.
+
+**Updated (2026-12-11):** New pack from the Sable Mod Discord thread (09:13 Europe/Warsaw), posted as `sable_mod.iobmod` with a request to update the mod. Adds Sable's missing pictures (portrait, full-body, sitting and back sprites), which were absent from the first upload, so her images now show in game; also switches her outfit mode from "player" to "single". Pack sha256 `24c4f2bb151c163aca6a69ee1a7b3d25f249d0f86abd4cbabdfcebd214ef9fec`.
 
 ## Layout
 
