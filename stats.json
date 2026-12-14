@@ -181,6 +181,11 @@
   "sammi": {
    "comments": [
     {
+     "name": "Knorr",
+     "text": "how did u unlock yukis room?? i did everything with her n she didnt invite me",
+     "ts": "2026-12-14T23:22:31.884000+00:00"
+    },
+    {
      "name": "Crookedpelt",
      "text": "Sammi mod does still work. Chatgpt did get Scarlet mod to work, thank , and i later asked chatgpt with index, Scarlet, and Sammi javascripts",
      "ts": "2026-12-06T21:56:27.423000+00:00"
@@ -189,11 +194,6 @@
      "name": "Sagivfer",
      "text": "Show me please",
      "ts": "2026-12-06T18:42:56.625000+00:00"
-    },
-    {
-     "name": "maegull",
-     "text": "i think it's intended for an older version that isn't up to download anymore",
-     "ts": "2026-12-06T16:51:03.543000+00:00"
     }
    ],
    "likes": 22,
@@ -206,7 +206,7 @@
     "💯": 3,
     "🔥": 7
    },
-   "replies": 42,
+   "replies": 43,
    "thread": "1575127335169171567",
    "title": "Sammi mod",
    "url": "https://discord.com/channels/1568321933768921212/1575127335169171567"
@@ -287,5 +287,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-14T23:19:18Z"
+ "updated": "2026-12-14T23:57:56Z"
 }
