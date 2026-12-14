@@ -1,0 +1,42 @@
+{
+  "kind": "script",
+  "loader": 1,
+  "id": "balance",
+  "name": "Balance",
+  "author": "festive4448",
+  "authorDiscord": "festive4448",
+  "version": "2026.12.14",
+  "gameMin": "52.0",
+  "testedOn": [
+    "v52.0x"
+  ],
+  "order": 20,
+  "targets": [
+    "main"
+  ],
+  "description": "Rebalances bloating and smell: diminishing returns at the top levels, weaker supplements, smoother face-sit values, 200% overflow and a dangerous top end. Locked Living Chair girls can rarely turn up as customers. This copy leaves out the original's old story-box layout change so it does not clash with the v52 mobile dialogue.",
+  "tags": [
+    "gameplay",
+    "balance"
+  ],
+  "girls": [],
+  "files": [
+    {
+      "path": "mods/balance/balance_mod.js",
+      "role": "code",
+      "targets": [
+        "main"
+      ],
+      "sha256": "d58442cdeb5b49354ff24dc4a10cd6c33d6f282f5e5035c80725ee298dcb143e",
+      "size": 17312
+    }
+  ],
+  "size": 17312,
+  "source": "https://discord.com/channels/1568321933768921212/1582017143417872505",
+  "sourceMessage": "https://discord.com/channels/1568321933768921212/1582017143417872505/1582019981590401026",
+  "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
+  "saveNotes": "Existing saves work. Removing it brings back the normal balance.",
+  "releasedAt": "2026-12-14T14:02:36+01:00",
+  "addedAt": "2026-12-14T15:53:41+01:00",
+  "notes": "Script mod (runs JavaScript in the game). Installed from the Online mods tab in v52.0x or later; older games ignore this entry. Library copy: section 8 (old story-box layout, style#iobDlgBottom) removed."
+}

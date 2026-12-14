@@ -1,0 +1,55 @@
+{
+  "kind": "script",
+  "loader": 1,
+  "id": "scarlet",
+  "name": "Scarlet",
+  "author": "festive4448",
+  "authorDiscord": "festive4448",
+  "version": "2026.12.14",
+  "gameMin": "52.0",
+  "testedOn": [
+    "v52.0x"
+  ],
+  "order": 30,
+  "targets": [
+    "main"
+  ],
+  "description": "Adds Scarlet, 30, a rude, self-centred and entitled customer who turns up only in the Living Chair job.",
+  "tags": [
+    "living-chair",
+    "character"
+  ],
+  "girls": [
+    "Scarlet"
+  ],
+  "files": [
+    {
+      "path": "mods/scarlet/scarlet_art.js",
+      "role": "art",
+      "targets": [
+        "main"
+      ],
+      "sha256": "807026fdfcbd25e18f4524bb9ceff233ecca54cd29b4a614d87c06113a0d7c90",
+      "size": 1617901
+    },
+    {
+      "path": "mods/scarlet/scarlet_mod.js",
+      "role": "code",
+      "targets": [
+        "main"
+      ],
+      "sha256": "a9a2b04155e07d98cd6601e8f6972fbd6839399880b604ee6e42c0d5d6a9d4c9",
+      "size": 99892
+    }
+  ],
+  "size": 1717793,
+  "source": "https://discord.com/channels/1568321933768921212/1576683314796953660",
+  "sourceMessage": "https://discord.com/channels/1568321933768921212/1576683314796953660/1576683314796953660",
+  "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
+  "saveNotes": "Existing saves work.",
+  "releasedAt": "2026-12-14T14:02:36+01:00",
+  "addedAt": "2026-12-14T15:53:41+01:00",
+  "cover": "mods/scarlet/cover.png",
+  "focus": "50% 12%",
+  "notes": "Script mod (runs JavaScript in the game). Installed from the Online mods tab in v52.0x or later; older games ignore this entry."
+}

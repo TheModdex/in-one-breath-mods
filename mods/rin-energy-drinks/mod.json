@@ -1,0 +1,55 @@
+{
+  "kind": "script",
+  "loader": 1,
+  "id": "rin-energy-drinks",
+  "name": "Rin: Energy Drinks",
+  "author": "festive4448",
+  "authorDiscord": "festive4448",
+  "version": "2026.12.14",
+  "gameMin": "52.0",
+  "testedOn": [
+    "v52.0x"
+  ],
+  "order": 50,
+  "targets": [
+    "main"
+  ],
+  "description": "Rin, the goth trainer at IronHer, runs on black-cherry energy drinks. Adds energy drink and burp scenes for Rin wherever she is, with sounds. No new pictures.",
+  "tags": [
+    "scenes",
+    "rin"
+  ],
+  "girls": [
+    "Rin"
+  ],
+  "files": [
+    {
+      "path": "mods/rin-energy-drinks/rin_art.js",
+      "role": "art",
+      "targets": [
+        "main"
+      ],
+      "sha256": "7bf9598255d01fcb9947dee81d028779f22eb9760020022798ec0778eb7ed1db",
+      "size": 1018883
+    },
+    {
+      "path": "mods/rin-energy-drinks/rin_mod.js",
+      "role": "code",
+      "targets": [
+        "main"
+      ],
+      "sha256": "81e91b142e50a3504ade57c8c88b1bcb9fd2f6068b63f5df479e7da4488acfb5",
+      "size": 21839
+    }
+  ],
+  "size": 1040722,
+  "source": "https://discord.com/channels/1568321933768921212/1582017143417872505",
+  "sourceMessage": "https://discord.com/channels/1568321933768921212/1582017143417872505/1582019981590401026",
+  "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
+  "saveNotes": "Existing saves work.",
+  "releasedAt": "2026-12-14T14:02:36+01:00",
+  "addedAt": "2026-12-14T15:53:41+01:00",
+  "cover": "mods/rin-energy-drinks/cover.png",
+  "focus": "50% 25%",
+  "notes": "Script mod (runs JavaScript in the game). Installed from the Online mods tab in v52.0x or later; older games ignore this entry."
+}
