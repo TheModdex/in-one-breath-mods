@@ -51,6 +51,6 @@
   "releasedAt": "2026-12-14T14:02:36+01:00",
   "addedAt": "2026-12-14T15:53:41+01:00",
   "cover": "mods/sammi/cover.png",
-  "focus": "25% 12%",
+  "focus": "50% 0%",
   "notes": "Script mod (runs JavaScript in the game). Installed from the Online mods tab in v52.0x or later; older games ignore this entry."
 }
