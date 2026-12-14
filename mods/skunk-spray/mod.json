@@ -1,0 +1,47 @@
+{
+  "kind": "script",
+  "loader": 1,
+  "id": "skunk-spray",
+  "name": "Skunk Mod",
+  "author": "Anon1495",
+  "authorDiscord": "anon1495_",
+  "version": "2026.12.14",
+  "gameMin": "52.0",
+  "testedOn": [
+    "v52.0x"
+  ],
+  "order": 60,
+  "targets": [
+    "main",
+    "forest"
+  ],
+  "description": "Forest skunk girls can spray you during a fight (a quick-time event). A spray costs Sanity every in-game hour for a few days, shown on a small Skunk badge. A Skunk button next to Settings opens the options: spray on or off, spray chance, how many days it lasts, and Sanity lost per hour.",
+  "tags": [
+    "forest",
+    "gameplay",
+    "settings"
+  ],
+  "girls": [],
+  "files": [
+    {
+      "path": "mods/skunk-spray/skunk_mod.js",
+      "role": "code",
+      "targets": [
+        "main",
+        "forest"
+      ],
+      "sha256": "9d260086ba4d617148f2e5480ac4f551060b80f4efdcc4b3c188ec2c36979135",
+      "size": 29811
+    }
+  ],
+  "size": 29811,
+  "source": "https://discord.com/channels/1568321933768921212/1582005578580893876",
+  "sourceMessage": "https://discord.com/channels/1568321933768921212/1582005578580893876/1582005578580893876",
+  "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
+  "saveNotes": "Settings are stored in this browser (skunk_spray_config). Removing the mod leaves your save working.",
+  "releasedAt": "2026-12-14T13:05:22+01:00",
+  "addedAt": "2026-12-14T15:53:41+01:00",
+  "cover": "mods/skunk-spray/cover.png",
+  "focus": "60% 45%",
+  "notes": "Script mod (runs JavaScript in the game). Installed from the Online mods tab in v52.0x or later; older games ignore this entry. Library copy: the emoji-only settings button and the emoji in the badge text were replaced with the text \"Skunk\"."
+}

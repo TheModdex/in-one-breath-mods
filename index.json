@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-11T09:48:19.283501+01:00",
+  "generated": "2026-12-14T15:53:41+01:00",
   "gameMin": "50.4.33",
   "mods": [
     {
@@ -137,6 +137,311 @@
       "size": 3305431,
       "source": "https://discord.com/channels/1568321933768921212/1580736602660012072",
       "focus": "50% 50%"
+    },
+    {
+      "kind": "script",
+      "loader": 1,
+      "id": "sammi",
+      "name": "Sammi",
+      "author": "festive4448",
+      "authorDiscord": "festive4448",
+      "version": "2026.12.14",
+      "gameMin": "52.0",
+      "testedOn": [
+        "v52.0x"
+      ],
+      "order": 10,
+      "targets": [
+        "main"
+      ],
+      "description": "Adds Sammi, a streamer, as a new dating character with her own schedule, scenes and pictures.",
+      "tags": [
+        "dating",
+        "character",
+        "streamer"
+      ],
+      "girls": [
+        "Sammi"
+      ],
+      "files": [
+        {
+          "path": "mods/sammi/sammi_art.js",
+          "role": "art",
+          "targets": [
+            "main"
+          ],
+          "sha256": "8d32c53ea2d01cb91d8844a0f0ea8ae74902e4b19d145a6a9b8330bcf37382d2",
+          "size": 1459244
+        },
+        {
+          "path": "mods/sammi/sammi_mod.js",
+          "role": "code",
+          "targets": [
+            "main"
+          ],
+          "sha256": "96bba733cef440ad44b456ec0537a900616d23d527156a55e01ba07c4a61a196",
+          "size": 78581
+        }
+      ],
+      "size": 1537825,
+      "source": "https://discord.com/channels/1568321933768921212/1575127335169171567",
+      "sourceMessage": "https://discord.com/channels/1568321933768921212/1575127335169171567/1575127335169171567",
+      "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
+      "saveNotes": "Saves made with Sammi keep her progress; if you remove the mod, her saved data is simply unused.",
+      "releasedAt": "2026-12-14T14:02:36+01:00",
+      "addedAt": "2026-12-14T15:53:41+01:00",
+      "cover": "mods/sammi/cover.png",
+      "focus": "25% 12%"
+    },
+    {
+      "kind": "script",
+      "loader": 1,
+      "id": "balance",
+      "name": "Balance",
+      "author": "festive4448",
+      "authorDiscord": "festive4448",
+      "version": "2026.12.14",
+      "gameMin": "52.0",
+      "testedOn": [
+        "v52.0x"
+      ],
+      "order": 20,
+      "targets": [
+        "main"
+      ],
+      "description": "Rebalances bloating and smell: diminishing returns at the top levels, weaker supplements, smoother face-sit values, 200% overflow and a dangerous top end. Locked Living Chair girls can rarely turn up as customers. This copy leaves out the original's old story-box layout change so it does not clash with the v52 mobile dialogue.",
+      "tags": [
+        "gameplay",
+        "balance"
+      ],
+      "girls": [],
+      "files": [
+        {
+          "path": "mods/balance/balance_mod.js",
+          "role": "code",
+          "targets": [
+            "main"
+          ],
+          "sha256": "d58442cdeb5b49354ff24dc4a10cd6c33d6f282f5e5035c80725ee298dcb143e",
+          "size": 17312
+        }
+      ],
+      "size": 17312,
+      "source": "https://discord.com/channels/1568321933768921212/1582017143417872505",
+      "sourceMessage": "https://discord.com/channels/1568321933768921212/1582017143417872505/1582019981590401026",
+      "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
+      "saveNotes": "Existing saves work. Removing it brings back the normal balance.",
+      "releasedAt": "2026-12-14T14:02:36+01:00",
+      "addedAt": "2026-12-14T15:53:41+01:00"
+    },
+    {
+      "kind": "script",
+      "loader": 1,
+      "id": "scarlet",
+      "name": "Scarlet",
+      "author": "festive4448",
+      "authorDiscord": "festive4448",
+      "version": "2026.12.14",
+      "gameMin": "52.0",
+      "testedOn": [
+        "v52.0x"
+      ],
+      "order": 30,
+      "targets": [
+        "main"
+      ],
+      "description": "Adds Scarlet, 30, a rude, self-centred and entitled customer who turns up only in the Living Chair job.",
+      "tags": [
+        "living-chair",
+        "character"
+      ],
+      "girls": [
+        "Scarlet"
+      ],
+      "files": [
+        {
+          "path": "mods/scarlet/scarlet_art.js",
+          "role": "art",
+          "targets": [
+            "main"
+          ],
+          "sha256": "807026fdfcbd25e18f4524bb9ceff233ecca54cd29b4a614d87c06113a0d7c90",
+          "size": 1617901
+        },
+        {
+          "path": "mods/scarlet/scarlet_mod.js",
+          "role": "code",
+          "targets": [
+            "main"
+          ],
+          "sha256": "a9a2b04155e07d98cd6601e8f6972fbd6839399880b604ee6e42c0d5d6a9d4c9",
+          "size": 99892
+        }
+      ],
+      "size": 1717793,
+      "source": "https://discord.com/channels/1568321933768921212/1576683314796953660",
+      "sourceMessage": "https://discord.com/channels/1568321933768921212/1576683314796953660/1576683314796953660",
+      "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
+      "saveNotes": "Existing saves work.",
+      "releasedAt": "2026-12-14T14:02:36+01:00",
+      "addedAt": "2026-12-14T15:53:41+01:00",
+      "cover": "mods/scarlet/cover.png",
+      "focus": "50% 12%"
+    },
+    {
+      "kind": "script",
+      "loader": 1,
+      "id": "victoria",
+      "name": "Victoria",
+      "author": "festive4448",
+      "authorDiscord": "festive4448",
+      "version": "2026.12.14",
+      "gameMin": "52.0",
+      "testedOn": [
+        "v52.0x"
+      ],
+      "order": 40,
+      "targets": [
+        "main"
+      ],
+      "description": "Adds Victoria Sieger, 35, who works the front desk at the IronHer gym. She was once Rin's volleyball captain. Gym actions, workouts and a volleyball rally with her.",
+      "tags": [
+        "dating",
+        "character",
+        "gym"
+      ],
+      "girls": [
+        "Victoria"
+      ],
+      "files": [
+        {
+          "path": "mods/victoria/victoria_art.js",
+          "role": "art",
+          "targets": [
+            "main"
+          ],
+          "sha256": "96bcc6365f13244cb502e71d3704969af8d3d3b2c6e620dce0ab11d4ce1de03e",
+          "size": 2553179
+        },
+        {
+          "path": "mods/victoria/victoria_mod.js",
+          "role": "code",
+          "targets": [
+            "main"
+          ],
+          "sha256": "3b477f73016525ae06c7db11e42ae85774ae212fe7aae1b1277255ca1ee9fd51",
+          "size": 142518
+        }
+      ],
+      "size": 2695697,
+      "source": "https://discord.com/channels/1568321933768921212/1582017143417872505",
+      "sourceMessage": "https://discord.com/channels/1568321933768921212/1582017143417872505/1582019981590401026",
+      "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
+      "saveNotes": "Existing saves work.",
+      "releasedAt": "2026-12-14T14:02:36+01:00",
+      "addedAt": "2026-12-14T15:53:41+01:00",
+      "cover": "mods/victoria/cover.png",
+      "focus": "50% 12%"
+    },
+    {
+      "kind": "script",
+      "loader": 1,
+      "id": "rin-energy-drinks",
+      "name": "Rin: Energy Drinks",
+      "author": "festive4448",
+      "authorDiscord": "festive4448",
+      "version": "2026.12.14",
+      "gameMin": "52.0",
+      "testedOn": [
+        "v52.0x"
+      ],
+      "order": 50,
+      "targets": [
+        "main"
+      ],
+      "description": "Rin, the goth trainer at IronHer, runs on black-cherry energy drinks. Adds energy drink and burp scenes for Rin wherever she is, with sounds. No new pictures.",
+      "tags": [
+        "scenes",
+        "rin"
+      ],
+      "girls": [
+        "Rin"
+      ],
+      "files": [
+        {
+          "path": "mods/rin-energy-drinks/rin_art.js",
+          "role": "art",
+          "targets": [
+            "main"
+          ],
+          "sha256": "7bf9598255d01fcb9947dee81d028779f22eb9760020022798ec0778eb7ed1db",
+          "size": 1018883
+        },
+        {
+          "path": "mods/rin-energy-drinks/rin_mod.js",
+          "role": "code",
+          "targets": [
+            "main"
+          ],
+          "sha256": "81e91b142e50a3504ade57c8c88b1bcb9fd2f6068b63f5df479e7da4488acfb5",
+          "size": 21839
+        }
+      ],
+      "size": 1040722,
+      "source": "https://discord.com/channels/1568321933768921212/1582017143417872505",
+      "sourceMessage": "https://discord.com/channels/1568321933768921212/1582017143417872505/1582019981590401026",
+      "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
+      "saveNotes": "Existing saves work.",
+      "releasedAt": "2026-12-14T14:02:36+01:00",
+      "addedAt": "2026-12-14T15:53:41+01:00",
+      "cover": "mods/rin-energy-drinks/cover.png",
+      "focus": "50% 25%"
+    },
+    {
+      "kind": "script",
+      "loader": 1,
+      "id": "skunk-spray",
+      "name": "Skunk Mod",
+      "author": "Anon1495",
+      "authorDiscord": "anon1495_",
+      "version": "2026.12.14",
+      "gameMin": "52.0",
+      "testedOn": [
+        "v52.0x"
+      ],
+      "order": 60,
+      "targets": [
+        "main",
+        "forest"
+      ],
+      "description": "Forest skunk girls can spray you during a fight (a quick-time event). A spray costs Sanity every in-game hour for a few days, shown on a small Skunk badge. A Skunk button next to Settings opens the options: spray on or off, spray chance, how many days it lasts, and Sanity lost per hour.",
+      "tags": [
+        "forest",
+        "gameplay",
+        "settings"
+      ],
+      "girls": [],
+      "files": [
+        {
+          "path": "mods/skunk-spray/skunk_mod.js",
+          "role": "code",
+          "targets": [
+            "main",
+            "forest"
+          ],
+          "sha256": "9d260086ba4d617148f2e5480ac4f551060b80f4efdcc4b3c188ec2c36979135",
+          "size": 29811
+        }
+      ],
+      "size": 29811,
+      "source": "https://discord.com/channels/1568321933768921212/1582005578580893876",
+      "sourceMessage": "https://discord.com/channels/1568321933768921212/1582005578580893876/1582005578580893876",
+      "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
+      "saveNotes": "Settings are stored in this browser (skunk_spray_config). Removing the mod leaves your save working.",
+      "releasedAt": "2026-12-14T13:05:22+01:00",
+      "addedAt": "2026-12-14T15:53:41+01:00",
+      "cover": "mods/skunk-spray/cover.png",
+      "focus": "60% 45%"
     }
   ]
 }

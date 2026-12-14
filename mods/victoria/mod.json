@@ -1,0 +1,56 @@
+{
+  "kind": "script",
+  "loader": 1,
+  "id": "victoria",
+  "name": "Victoria",
+  "author": "festive4448",
+  "authorDiscord": "festive4448",
+  "version": "2026.12.14",
+  "gameMin": "52.0",
+  "testedOn": [
+    "v52.0x"
+  ],
+  "order": 40,
+  "targets": [
+    "main"
+  ],
+  "description": "Adds Victoria Sieger, 35, who works the front desk at the IronHer gym. She was once Rin's volleyball captain. Gym actions, workouts and a volleyball rally with her.",
+  "tags": [
+    "dating",
+    "character",
+    "gym"
+  ],
+  "girls": [
+    "Victoria"
+  ],
+  "files": [
+    {
+      "path": "mods/victoria/victoria_art.js",
+      "role": "art",
+      "targets": [
+        "main"
+      ],
+      "sha256": "96bcc6365f13244cb502e71d3704969af8d3d3b2c6e620dce0ab11d4ce1de03e",
+      "size": 2553179
+    },
+    {
+      "path": "mods/victoria/victoria_mod.js",
+      "role": "code",
+      "targets": [
+        "main"
+      ],
+      "sha256": "3b477f73016525ae06c7db11e42ae85774ae212fe7aae1b1277255ca1ee9fd51",
+      "size": 142518
+    }
+  ],
+  "size": 2695697,
+  "source": "https://discord.com/channels/1568321933768921212/1582017143417872505",
+  "sourceMessage": "https://discord.com/channels/1568321933768921212/1582017143417872505/1582019981590401026",
+  "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
+  "saveNotes": "Existing saves work.",
+  "releasedAt": "2026-12-14T14:02:36+01:00",
+  "addedAt": "2026-12-14T15:53:41+01:00",
+  "cover": "mods/victoria/cover.png",
+  "focus": "50% 12%",
+  "notes": "Script mod (runs JavaScript in the game). Installed from the Online mods tab in v52.0x or later; older games ignore this entry."
+}

@@ -73,6 +73,76 @@ If a pack is broken, the game imports it disabled and shows the error. Official 
 
 **Updated (2026-12-11):** New pack from the Sable Mod Discord thread (09:13 Europe/Warsaw), posted as `sable_mod.iobmod` with a request to update the mod. Adds Sable's missing pictures (portrait, full-body, sitting and back sprites), which were absent from the first upload, so her images now show in game; also switches her outfit mode from "player" to "single". Pack sha256 `24c4f2bb151c163aca6a69ee1a7b3d25f249d0f86abd4cbabdfcebd214ef9fec`.
 
+## Script mods
+
+Script mods are JavaScript files that change the game itself (new characters made in code, scenes, rule changes). They need In One Breath **v52.0x** or later and are installed from **Modding Studio > Online mods** (cards marked **SCRIPT**). Older games ignore these entries.
+
+- **They run code with full access to the game and its saved data in that browser.** The game shows a warning and asks you to tick "I understand" before installing.
+- Each file is checked against the `sha256` and `size` in `index.json` before it is stored.
+- Changes start after a reload. Turn them off or remove them in the Mod Library. Start the game with `?nomods=1` to skip all script mods once; if the game fails to finish starting, it skips them on the next start and asks what to do.
+
+These mods were copied from the public In One Breath Discord with credit to their authors. **Authors: if you want your mod taken down or changed, say so on Discord and it will be removed.**
+
+### Sammi (script)
+- Author: **festive4448** (`festive4448`)
+- Version: `2026.12.14` (date of the Discord upload; needs game `52.0` or later)
+- Characters: Sammi
+- Runs in: main
+- Files: [`sammi_art.js`](mods/sammi/sammi_art.js) (1.4 MB), [`sammi_mod.js`](mods/sammi/sammi_mod.js) (77 KB)
+- Source: [Discord post](https://discord.com/channels/1568321933768921212/1575127335169171567/1575127335169171567)
+- Takedown on request.
+- Adds Sammi, a streamer, as a new dating character with her own schedule, scenes and pictures.
+
+### Balance (script)
+- Author: **festive4448** (`festive4448`)
+- Version: `2026.12.14` (date of the Discord upload; needs game `52.0` or later)
+- Runs in: main
+- Files: [`balance_mod.js`](mods/balance/balance_mod.js) (17 KB)
+- Source: [Discord post](https://discord.com/channels/1568321933768921212/1582017143417872505/1582019981590401026)
+- Takedown on request.
+- Library copy: the original section 8 (old story-box layout) is removed so it does not clash with the v52 mobile dialogue.
+- Rebalances bloating and smell: diminishing returns at the top levels, weaker supplements, smoother face-sit values, 200% overflow and a dangerous top end. Locked Living Chair girls can rarely turn up as customers. This copy leaves out the original's old story-box layout change so it does not clash with the v52 mobile dialogue.
+
+### Scarlet (script)
+- Author: **festive4448** (`festive4448`)
+- Version: `2026.12.14` (date of the Discord upload; needs game `52.0` or later)
+- Characters: Scarlet
+- Runs in: main
+- Files: [`scarlet_art.js`](mods/scarlet/scarlet_art.js) (1.5 MB), [`scarlet_mod.js`](mods/scarlet/scarlet_mod.js) (98 KB)
+- Source: [Discord post](https://discord.com/channels/1568321933768921212/1576683314796953660/1576683314796953660)
+- Takedown on request.
+- Adds Scarlet, 30, a rude, self-centred and entitled customer who turns up only in the Living Chair job.
+
+### Victoria (script)
+- Author: **festive4448** (`festive4448`)
+- Version: `2026.12.14` (date of the Discord upload; needs game `52.0` or later)
+- Characters: Victoria
+- Runs in: main
+- Files: [`victoria_art.js`](mods/victoria/victoria_art.js) (2.4 MB), [`victoria_mod.js`](mods/victoria/victoria_mod.js) (139 KB)
+- Source: [Discord post](https://discord.com/channels/1568321933768921212/1582017143417872505/1582019981590401026)
+- Takedown on request.
+- Adds Victoria Sieger, 35, who works the front desk at the IronHer gym. She was once Rin's volleyball captain. Gym actions, workouts and a volleyball rally with her.
+
+### Rin: Energy Drinks (script)
+- Author: **festive4448** (`festive4448`)
+- Version: `2026.12.14` (date of the Discord upload; needs game `52.0` or later)
+- Characters: Rin
+- Runs in: main
+- Files: [`rin_art.js`](mods/rin-energy-drinks/rin_art.js) (995 KB), [`rin_mod.js`](mods/rin-energy-drinks/rin_mod.js) (21 KB)
+- Source: [Discord post](https://discord.com/channels/1568321933768921212/1582017143417872505/1582019981590401026)
+- Takedown on request.
+- Rin, the goth trainer at IronHer, runs on black-cherry energy drinks. Adds energy drink and burp scenes for Rin wherever she is, with sounds. No new pictures.
+
+### Skunk Mod (script)
+- Author: **Anon1495** (`anon1495_`)
+- Version: `2026.12.14` (date of the Discord upload; needs game `52.0` or later)
+- Runs in: main, forest
+- Files: [`skunk_mod.js`](mods/skunk-spray/skunk_mod.js) (29 KB)
+- Source: [Discord post](https://discord.com/channels/1568321933768921212/1582005578580893876/1582005578580893876)
+- Takedown on request.
+- Library copy: the emoji-only settings button and the emoji in the badge are replaced with the text "Skunk" (the game shows no emoji).
+- Forest skunk girls can spray you during a fight (a quick-time event). A spray costs Sanity every in-game hour for a few days, shown on a small Skunk badge. A Skunk button next to Settings opens the options: spray on or off, spray chance, how many days it lasts, and Sanity lost per hour.
+
 ## Layout
 
 ```
@@ -80,6 +150,7 @@ index.json                 # schema version 1, list of all mods for the game to 
 mods/<id>/mod.json         # id, name, author, version, gameMin, description, tags, girls, cover, sha256, size
 mods/<id>/cover.png        # upper-body / face crop (the in-game card is a wide banner)
 mods/<id>/*.iobmod         # the installable pack
+mods/<id>/*.js             # script mods (kind "script" in index.json; files[] with path, role, targets, sha256, size)
 ```
 
 Covers should show the character's face. The Online mods card is a short, wide banner and will crop a full-body picture. Optional `focus` in `mod.json` and `index.json` (for example `"50% 20%"` or `{ "x": 50, "y": 20 }`) sets where the card keeps the image, so the face stays in frame.
