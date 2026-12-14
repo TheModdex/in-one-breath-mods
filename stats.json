@@ -2,6 +2,29 @@
  "forum": "1574150619239940268",
  "guild": "1568321933768921212",
  "mods": {
+  "balance": {
+   "comments": [
+    {
+     "name": "festive4448",
+     "text": "Whoops, and there's the actual file",
+     "ts": "2026-12-14T13:02:43.715000+00:00"
+    },
+    {
+     "name": "festive4448",
+     "text": "TROUBLESHOOTING\n---------------\n- A mod didn't load: make sure both its files are in the SAME folder as the .html, with the\n exact names. Watch for \"lake_mod (1).js\" or a hidden .txt on the end.\n Mac…",
+     "ts": "2026-12-14T12:51:26.397000+00:00"
+    }
+   ],
+   "likes": 2,
+   "reactionImg": {},
+   "reactions": {
+    "🔥": 2
+   },
+   "replies": 4,
+   "thread": "1582017143417872505",
+   "title": "Rin & Victoria",
+   "url": "https://discord.com/channels/1568321933768921212/1582017143417872505"
+  },
   "mandy": {
    "comments": [
     {
@@ -86,6 +109,29 @@
    "title": "Milk's Characters",
    "url": "https://discord.com/channels/1568321933768921212/1574328041373565028"
   },
+  "rin-energy-drinks": {
+   "comments": [
+    {
+     "name": "festive4448",
+     "text": "Whoops, and there's the actual file",
+     "ts": "2026-12-14T13:02:43.715000+00:00"
+    },
+    {
+     "name": "festive4448",
+     "text": "TROUBLESHOOTING\n---------------\n- A mod didn't load: make sure both its files are in the SAME folder as the .html, with the\n exact names. Watch for \"lake_mod (1).js\" or a hidden .txt on the end.\n Mac…",
+     "ts": "2026-12-14T12:51:26.397000+00:00"
+    }
+   ],
+   "likes": 2,
+   "reactionImg": {},
+   "reactions": {
+    "🔥": 2
+   },
+   "replies": 4,
+   "thread": "1582017143417872505",
+   "title": "Rin & Victoria",
+   "url": "https://discord.com/channels/1568321933768921212/1582017143417872505"
+  },
   "ruby": {
    "comments": [
     {
@@ -131,8 +177,115 @@
    "thread": "1580736602660012072",
    "title": "Sable Mod",
    "url": "https://discord.com/channels/1568321933768921212/1580736602660012072"
+  },
+  "sammi": {
+   "comments": [
+    {
+     "name": "Crookedpelt",
+     "text": "Sammi mod does still work. Chatgpt did get Scarlet mod to work, thank , and i later asked chatgpt with index, Scarlet, and Sammi javascripts",
+     "ts": "2026-12-06T21:56:27.423000+00:00"
+    },
+    {
+     "name": "Sagivfer",
+     "text": "Show me please",
+     "ts": "2026-12-06T18:42:56.625000+00:00"
+    },
+    {
+     "name": "maegull",
+     "text": "i think it's intended for an older version that isn't up to download anymore",
+     "ts": "2026-12-06T16:51:03.543000+00:00"
+    }
+   ],
+   "likes": 22,
+   "reactionImg": {
+    ":MoreFire:": "https://cdn.discordapp.com/emojis/1167245247764516955.gif?size=32"
+   },
+   "reactions": {
+    ":MoreFire:": 1,
+    "👀": 11,
+    "💯": 3,
+    "🔥": 7
+   },
+   "replies": 42,
+   "thread": "1575127335169171567",
+   "title": "Sammi mod",
+   "url": "https://discord.com/channels/1568321933768921212/1575127335169171567"
+  },
+  "scarlet": {
+   "comments": [
+    {
+     "name": "RenKurenai",
+     "text": "nvm",
+     "ts": "2026-12-12T20:12:41.181000+00:00"
+    },
+    {
+     "name": "RenKurenai",
+     "text": "I cant understand how to install this",
+     "ts": "2026-12-12T11:47:13.803000+00:00"
+    },
+    {
+     "name": "Crookedpelt",
+     "text": "yea game restart and load up the autosave",
+     "ts": "2026-12-08T20:48:11.049000+00:00"
+    }
+   ],
+   "likes": 11,
+   "reactionImg": {},
+   "reactions": {
+    "🔥": 11
+   },
+   "replies": 22,
+   "thread": "1576683314796953660",
+   "title": "Scarlet mod",
+   "url": "https://discord.com/channels/1568321933768921212/1576683314796953660"
+  },
+  "skunk-spray": {
+   "comments": [
+    {
+     "name": "Anon1495",
+     "text": "I'm still thinking it up, I was thinking of the main girls that would have some special dialogue lines or event if you see them under the spray effect",
+     "ts": "2026-12-14T15:07:35.399000+00:00"
+    },
+    {
+     "name": "imsuperungabunga",
+     "text": "who all reacts to you being sprayed?",
+     "ts": "2026-12-14T14:48:51.521000+00:00"
+    }
+   ],
+   "likes": 1,
+   "reactionImg": {},
+   "reactions": {
+    "🔥": 1
+   },
+   "replies": 3,
+   "thread": "1582005578580893876",
+   "title": "Skunk Mod",
+   "url": "https://discord.com/channels/1568321933768921212/1582005578580893876"
+  },
+  "victoria": {
+   "comments": [
+    {
+     "name": "festive4448",
+     "text": "Whoops, and there's the actual file",
+     "ts": "2026-12-14T13:02:43.715000+00:00"
+    },
+    {
+     "name": "festive4448",
+     "text": "TROUBLESHOOTING\n---------------\n- A mod didn't load: make sure both its files are in the SAME folder as the .html, with the\n exact names. Watch for \"lake_mod (1).js\" or a hidden .txt on the end.\n Mac…",
+     "ts": "2026-12-14T12:51:26.397000+00:00"
+    }
+   ],
+   "likes": 2,
+   "reactionImg": {},
+   "reactions": {
+    "🔥": 2
+   },
+   "replies": 4,
+   "thread": "1582017143417872505",
+   "title": "Rin & Victoria",
+   "url": "https://discord.com/channels/1568321933768921212/1582017143417872505"
   }
  },
  "schema": 1,
- "updated": "2026-12-13T14:28:02Z"
+ "updated": "2026-12-14T16:26:55Z"
 }
