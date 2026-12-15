@@ -15,10 +15,10 @@
      "ts": "2026-12-14T12:51:26.397000+00:00"
     }
    ],
-   "likes": 2,
+   "likes": 3,
    "reactionImg": {},
    "reactions": {
-    "🔥": 2
+    "🔥": 3
    },
    "replies": 4,
    "thread": "1582017143417872505",
@@ -43,12 +43,12 @@
      "ts": "2026-11-28T18:38:33.368000+00:00"
     }
    ],
-   "likes": 5,
+   "likes": 6,
    "reactionImg": {
     ":BowHeart:": "https://cdn.discordapp.com/emojis/824794762833166366.gif?size=32"
    },
    "reactions": {
-    ":BowHeart:": 5
+    ":BowHeart:": 6
    },
    "replies": 10,
    "thread": "1575258394368016464",
@@ -73,9 +73,11 @@
      "ts": "2026-12-05T12:28:07.980000+00:00"
     }
    ],
-   "likes": 0,
+   "likes": 1,
    "reactionImg": {},
-   "reactions": {},
+   "reactions": {
+    "❤️": 1
+   },
    "replies": 6,
    "thread": "1578743558800932975",
    "title": "Maya mod",
@@ -99,10 +101,10 @@
      "ts": "2026-11-29T22:14:36.975000+00:00"
     }
    ],
-   "likes": 5,
+   "likes": 6,
    "reactionImg": {},
    "reactions": {
-    "❤️": 5
+    "❤️": 6
    },
    "replies": 16,
    "thread": "1574328041373565028",
@@ -122,10 +124,10 @@
      "ts": "2026-12-14T12:51:26.397000+00:00"
     }
    ],
-   "likes": 2,
+   "likes": 3,
    "reactionImg": {},
    "reactions": {
-    "🔥": 2
+    "🔥": 3
    },
    "replies": 4,
    "thread": "1582017143417872505",
@@ -140,10 +142,10 @@
      "ts": "2026-12-04T06:20:58.867000+00:00"
     }
    ],
-   "likes": 1,
+   "likes": 2,
    "reactionImg": {},
    "reactions": {
-    "❤️": 1
+    "❤️": 2
    },
    "replies": 3,
    "thread": "1578253877076304013",
@@ -168,10 +170,10 @@
      "ts": "2026-12-12T19:42:42.251000+00:00"
     }
    ],
-   "likes": 4,
+   "likes": 5,
    "reactionImg": {},
    "reactions": {
-    "😋": 4
+    "😋": 5
    },
    "replies": 19,
    "thread": "1580736602660012072",
@@ -196,13 +198,13 @@
      "ts": "2026-12-14T23:22:31.884000+00:00"
     }
    ],
-   "likes": 22,
+   "likes": 23,
    "reactionImg": {
     ":MoreFire:": "https://cdn.discordapp.com/emojis/1167245247764516955.gif?size=32"
    },
    "reactions": {
     ":MoreFire:": 1,
-    "👀": 11,
+    "👀": 12,
     "💯": 3,
     "🔥": 7
    },
@@ -229,10 +231,10 @@
      "ts": "2026-12-08T20:48:11.049000+00:00"
     }
    ],
-   "likes": 11,
+   "likes": 12,
    "reactionImg": {},
    "reactions": {
-    "🔥": 11
+    "🔥": 12
    },
    "replies": 22,
    "thread": "1576683314796953660",
@@ -275,10 +277,10 @@
      "ts": "2026-12-14T12:51:26.397000+00:00"
     }
    ],
-   "likes": 2,
+   "likes": 3,
    "reactionImg": {},
    "reactions": {
-    "🔥": 2
+    "🔥": 3
    },
    "replies": 4,
    "thread": "1582017143417872505",
@@ -287,5 +289,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-15T02:51:33Z"
+ "updated": "2026-12-15T04:23:19Z"
 }
