@@ -216,6 +216,11 @@
   "scarlet": {
    "comments": [
     {
+     "name": "yanto",
+     "text": "how do i even encounter her",
+     "ts": "2026-12-15T07:40:40.527000+00:00"
+    },
+    {
      "name": "RenKurenai",
      "text": "nvm",
      "ts": "2026-12-12T20:12:41.181000+00:00"
@@ -224,11 +229,6 @@
      "name": "RenKurenai",
      "text": "I cant understand how to install this",
      "ts": "2026-12-12T11:47:13.803000+00:00"
-    },
-    {
-     "name": "Crookedpelt",
-     "text": "yea game restart and load up the autosave",
-     "ts": "2026-12-08T20:48:11.049000+00:00"
     }
    ],
    "likes": 12,
@@ -236,7 +236,7 @@
    "reactions": {
     "🔥": 12
    },
-   "replies": 22,
+   "replies": 23,
    "thread": "1576683314796953660",
    "title": "Scarlet mod",
    "url": "https://discord.com/channels/1568321933768921212/1576683314796953660"
@@ -289,5 +289,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-15T04:23:19Z"
+ "updated": "2026-12-15T07:48:48Z"
 }
