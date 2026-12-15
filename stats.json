@@ -181,6 +181,11 @@
   "sammi": {
    "comments": [
     {
+     "name": "Knorr",
+     "text": "i giver her like 20 of the most expansive one",
+     "ts": "2026-12-15T02:31:54.567000+00:00"
+    },
+    {
      "name": "Spenzam",
      "text": "Did you try upping libido?",
      "ts": "2026-12-15T00:20:53.655000+00:00"
@@ -189,11 +194,6 @@
      "name": "Knorr",
      "text": "how did u unlock yukis room?? i did everything with her n she didnt invite me",
      "ts": "2026-12-14T23:22:31.884000+00:00"
-    },
-    {
-     "name": "Crookedpelt",
-     "text": "Sammi mod does still work. Chatgpt did get Scarlet mod to work, thank , and i later asked chatgpt with index, Scarlet, and Sammi javascripts",
-     "ts": "2026-12-06T21:56:27.423000+00:00"
     }
    ],
    "likes": 22,
@@ -206,7 +206,7 @@
     "💯": 3,
     "🔥": 7
    },
-   "replies": 44,
+   "replies": 45,
    "thread": "1575127335169171567",
    "title": "Sammi mod",
    "url": "https://discord.com/channels/1568321933768921212/1575127335169171567"
@@ -252,10 +252,10 @@
      "ts": "2026-12-14T14:48:51.521000+00:00"
     }
    ],
-   "likes": 1,
+   "likes": 2,
    "reactionImg": {},
    "reactions": {
-    "🔥": 1
+    "🔥": 2
    },
    "replies": 3,
    "thread": "1582005578580893876",
@@ -287,5 +287,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-15T00:24:43Z"
+ "updated": "2026-12-15T02:51:33Z"
 }
