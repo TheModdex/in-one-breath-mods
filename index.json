@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-14T15:53:41+01:00",
+  "generated": "2026-12-16T17:59:39.428868+01:00",
   "gameMin": "50.4.33",
   "mods": [
     {
@@ -8,7 +8,7 @@
       "name": "Milk's Characters",
       "author": "Evil Milk",
       "authorDiscord": "xerorez_official",
-      "version": "2026.12.03",
+      "version": "2026.12.16",
       "gameMin": "50.4.33",
       "description": "Some of my OCs put into the game. Characters: Madison (19, college student), Donna (25, store clerk), and Aimi (19, mysterious girl). Locations: Madison's Apartment, Fart-Mart, Donna's Home, G.G.U. Courtyard, and a Warehouse.",
       "tags": [
@@ -30,8 +30,8 @@
       ],
       "cover": "mods/milks-characters/cover.png",
       "file": "mods/milks-characters/milk_s_characters.iobmod",
-      "sha256": "da82ca1059c720b1e392910432711c86d2aa4fc58cb381b415f3d95abbdc1000",
-      "size": 48042119,
+      "sha256": "d0dc9f2e8d97890245f81a0dc6f45c5826a206ded34ca35e01fb966d7dc65ca6",
+      "size": 48043327,
       "source": "https://discord.com/channels/1568321933768921212/1574328041373565028",
       "focus": "50% 20%"
     },
