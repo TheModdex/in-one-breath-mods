@@ -15,10 +15,10 @@
      "ts": "2026-12-14T12:51:26.397000+00:00"
     }
    ],
-   "likes": 3,
+   "likes": 4,
    "reactionImg": {},
    "reactions": {
-    "🔥": 3
+    "🔥": 4
    },
    "replies": 4,
    "thread": "1582017143417872505",
@@ -124,10 +124,10 @@
      "ts": "2026-12-14T12:51:26.397000+00:00"
     }
    ],
-   "likes": 3,
+   "likes": 4,
    "reactionImg": {},
    "reactions": {
-    "🔥": 3
+    "🔥": 4
    },
    "replies": 4,
    "thread": "1582017143417872505",
@@ -183,6 +183,11 @@
   "sammi": {
    "comments": [
     {
+     "name": "VPV1209",
+     "text": "How do I update/see what im currently on?",
+     "ts": "2026-12-16T14:52:54.428000+00:00"
+    },
+    {
      "name": "Milo",
      "text": "nevermind i just forgot to update :)",
      "ts": "2026-12-16T13:35:10.655000+00:00"
@@ -191,11 +196,6 @@
      "name": "Milo",
      "text": "sadly dont see it :(",
      "ts": "2026-12-16T13:31:09.907000+00:00"
-    },
-    {
-     "name": "Knorr",
-     "text": "~~i giver her like 20 of the most expansive one~~ nvm, it work lol",
-     "ts": "2026-12-15T02:31:54.567000+00:00"
     }
    ],
    "likes": 23,
@@ -208,7 +208,7 @@
     "💯": 3,
     "🔥": 7
    },
-   "replies": 47,
+   "replies": 48,
    "thread": "1575127335169171567",
    "title": "Sammi mod",
    "url": "https://discord.com/channels/1568321933768921212/1575127335169171567"
@@ -254,10 +254,10 @@
      "ts": "2026-12-14T14:48:51.521000+00:00"
     }
    ],
-   "likes": 2,
+   "likes": 3,
    "reactionImg": {},
    "reactions": {
-    "🔥": 2
+    "🔥": 3
    },
    "replies": 3,
    "thread": "1582005578580893876",
@@ -277,10 +277,10 @@
      "ts": "2026-12-14T12:51:26.397000+00:00"
     }
    ],
-   "likes": 3,
+   "likes": 4,
    "reactionImg": {},
    "reactions": {
-    "🔥": 3
+    "🔥": 4
    },
    "replies": 4,
    "thread": "1582017143417872505",
@@ -289,5 +289,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-16T13:54:38Z"
+ "updated": "2026-12-16T14:57:31Z"
 }
