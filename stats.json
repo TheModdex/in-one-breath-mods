@@ -86,6 +86,11 @@
   "milks-characters": {
    "comments": [
     {
+     "name": ".barely // human",
+     "text": "For sure, definitely makes sense",
+     "ts": "2026-12-16T06:38:29.367000+00:00"
+    },
+    {
      "name": "New Milk",
      "text": "All the images are working, so what I think is causing it is maybe because i have her set as a dating only character",
      "ts": "2026-12-16T04:00:12.584000+00:00"
@@ -94,11 +99,6 @@
      "name": ".barely // human",
      "text": "Seconded",
      "ts": "2026-12-16T02:48:31.137000+00:00"
-    },
-    {
-     "name": "Knorr",
-     "text": "i think aimi endurance challenge is broken",
-     "ts": "2026-12-15T20:39:09.265000+00:00"
     }
    ],
    "likes": 6,
@@ -106,7 +106,7 @@
    "reactions": {
     "❤️": 6
    },
-   "replies": 19,
+   "replies": 20,
    "thread": "1574328041373565028",
    "title": "Milk's Characters",
    "url": "https://discord.com/channels/1568321933768921212/1574328041373565028"
@@ -289,5 +289,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-16T04:19:41Z"
+ "updated": "2026-12-16T06:48:58Z"
 }
