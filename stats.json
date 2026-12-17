@@ -183,6 +183,11 @@
   "sammi": {
    "comments": [
     {
+     "name": "Milo",
+     "text": "you need to go to the games itch.io page and on the bottom left or top right will show the version (only need to manually update if downloaded)",
+     "ts": "2026-12-17T13:10:03.049000+00:00"
+    },
+    {
      "name": "VPV1209",
      "text": "How do I update/see what im currently on?",
      "ts": "2026-12-16T14:52:54.428000+00:00"
@@ -191,11 +196,6 @@
      "name": "Milo",
      "text": "nevermind i just forgot to update :)",
      "ts": "2026-12-16T13:35:10.655000+00:00"
-    },
-    {
-     "name": "Milo",
-     "text": "sadly dont see it :(",
-     "ts": "2026-12-16T13:31:09.907000+00:00"
     }
    ],
    "likes": 23,
@@ -208,7 +208,7 @@
     "💯": 3,
     "🔥": 7
    },
-   "replies": 48,
+   "replies": 49,
    "thread": "1575127335169171567",
    "title": "Sammi mod",
    "url": "https://discord.com/channels/1568321933768921212/1575127335169171567"
@@ -289,5 +289,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-16T17:22:30Z"
+ "updated": "2026-12-17T13:19:30Z"
 }
