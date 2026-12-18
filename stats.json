@@ -5,6 +5,11 @@
   "balance": {
    "comments": [
     {
+     "name": "festive4448",
+     "text": "Maeve is an AI and can likely help you in your native language. Alternatively you can just rename your file, since it works with all versions.",
+     "ts": "2026-12-18T19:42:24.022000+00:00"
+    },
+    {
      "name": "히드",
      "text": "I cant English well and I cant get v50, so i cant apply that mod, can u share ur screen applying this mod later?",
      "ts": "2026-12-18T18:34:32.520000+00:00"
@@ -13,11 +18,6 @@
      "name": "festive4448",
      "text": "Whoops, and there's the actual file",
      "ts": "2026-12-14T13:02:43.715000+00:00"
-    },
-    {
-     "name": "festive4448",
-     "text": "TROUBLESHOOTING\n---------------\n- A mod didn't load: make sure both its files are in the SAME folder as the .html, with the\n exact names. Watch for \"lake_mod (1).js\" or a hidden .txt on the end.\n Mac…",
-     "ts": "2026-12-14T12:51:26.397000+00:00"
     }
    ],
    "likes": 4,
@@ -25,7 +25,7 @@
    "reactions": {
     "🔥": 4
    },
-   "replies": 5,
+   "replies": 6,
    "thread": "1582017143417872505",
    "title": "Rin & Victoria",
    "url": "https://discord.com/channels/1568321933768921212/1582017143417872505"
@@ -119,6 +119,11 @@
   "rin-energy-drinks": {
    "comments": [
     {
+     "name": "festive4448",
+     "text": "Maeve is an AI and can likely help you in your native language. Alternatively you can just rename your file, since it works with all versions.",
+     "ts": "2026-12-18T19:42:24.022000+00:00"
+    },
+    {
      "name": "히드",
      "text": "I cant English well and I cant get v50, so i cant apply that mod, can u share ur screen applying this mod later?",
      "ts": "2026-12-18T18:34:32.520000+00:00"
@@ -127,11 +132,6 @@
      "name": "festive4448",
      "text": "Whoops, and there's the actual file",
      "ts": "2026-12-14T13:02:43.715000+00:00"
-    },
-    {
-     "name": "festive4448",
-     "text": "TROUBLESHOOTING\n---------------\n- A mod didn't load: make sure both its files are in the SAME folder as the .html, with the\n exact names. Watch for \"lake_mod (1).js\" or a hidden .txt on the end.\n Mac…",
-     "ts": "2026-12-14T12:51:26.397000+00:00"
     }
    ],
    "likes": 4,
@@ -139,7 +139,7 @@
    "reactions": {
     "🔥": 4
    },
-   "replies": 5,
+   "replies": 6,
    "thread": "1582017143417872505",
    "title": "Rin & Victoria",
    "url": "https://discord.com/channels/1568321933768921212/1582017143417872505"
@@ -277,6 +277,11 @@
   "victoria": {
    "comments": [
     {
+     "name": "festive4448",
+     "text": "Maeve is an AI and can likely help you in your native language. Alternatively you can just rename your file, since it works with all versions.",
+     "ts": "2026-12-18T19:42:24.022000+00:00"
+    },
+    {
      "name": "히드",
      "text": "I cant English well and I cant get v50, so i cant apply that mod, can u share ur screen applying this mod later?",
      "ts": "2026-12-18T18:34:32.520000+00:00"
@@ -285,11 +290,6 @@
      "name": "festive4448",
      "text": "Whoops, and there's the actual file",
      "ts": "2026-12-14T13:02:43.715000+00:00"
-    },
-    {
-     "name": "festive4448",
-     "text": "TROUBLESHOOTING\n---------------\n- A mod didn't load: make sure both its files are in the SAME folder as the .html, with the\n exact names. Watch for \"lake_mod (1).js\" or a hidden .txt on the end.\n Mac…",
-     "ts": "2026-12-14T12:51:26.397000+00:00"
     }
    ],
    "likes": 4,
@@ -297,12 +297,12 @@
    "reactions": {
     "🔥": 4
    },
-   "replies": 5,
+   "replies": 6,
    "thread": "1582017143417872505",
    "title": "Rin & Victoria",
    "url": "https://discord.com/channels/1568321933768921212/1582017143417872505"
   }
  },
  "schema": 1,
- "updated": "2026-12-18T18:54:43Z"
+ "updated": "2026-12-18T19:51:10Z"
 }
