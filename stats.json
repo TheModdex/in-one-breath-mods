@@ -43,12 +43,12 @@
      "ts": "2026-11-28T18:38:33.368000+00:00"
     }
    ],
-   "likes": 6,
+   "likes": 7,
    "reactionImg": {
     ":BowHeart:": "https://cdn.discordapp.com/emojis/824794762833166366.gif?size=32"
    },
    "reactions": {
-    ":BowHeart:": 6
+    ":BowHeart:": 7
    },
    "replies": 10,
    "thread": "1575258394368016464",
@@ -289,5 +289,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-17T16:52:46Z"
+ "updated": "2026-12-18T13:58:23Z"
 }
