@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T17:59:39.428868+01:00",
+  "generated": "2026-12-20T17:22:52.126212+01:00",
   "gameMin": "50.4.33",
   "mods": [
     {
@@ -137,6 +137,52 @@
       "size": 3305431,
       "source": "https://discord.com/channels/1568321933768921212/1580736602660012072",
       "focus": "50% 50%"
+    },
+    {
+      "id": "naruto-girls",
+      "name": "Naruto Girls",
+      "author": "ikiki",
+      "authorDiscord": "amadesu56",
+      "version": "2026.12.20",
+      "gameMin": "50.4.33",
+      "description": "Adds girls from the Naruto series. Dating + living chair: Sakura (18), Ino (18), Hinata (18), Tsunade (51). Living chair only: Anko (28), Kurenai (32), Samui (29), Shizune (31), Temari (19), Ten-Ten (18), Mei Terumi (31), Karui (18). Locations: Konoha, Training Grounds, Hokage's Office, Konoha Hospital, Hyuuga Clan Dojo, Yamanaka Flower Shop, plus apartments/bedrooms for the dateable girls. Includes custom music, custom fart sounds for the dateable girls, minigames, nurse outfits (Sakura, Tsunade), bikini outfits for all dateable girls and Sakura's mission outfit.",
+      "tags": [
+        "dating",
+        "living-chair",
+        "rooms"
+      ],
+      "girls": [
+        "Sakura",
+        "Ino",
+        "Hinata",
+        "Tsunade",
+        "Anko",
+        "Kurenai",
+        "Samui",
+        "Shizune",
+        "Temari",
+        "Ten-Ten",
+        "Mei Terumi",
+        "Karui"
+      ],
+      "rooms": [
+        "Konoha",
+        "Training Grounds",
+        "Hokage's Office",
+        "Yamanaka Flower Shop",
+        "Sakura's Apartment",
+        "Hyuuga Clan Dojo",
+        "Hinata's Bedroom",
+        "Ino's Apartment",
+        "Tsunade's Apartment",
+        "Konoha Hospital"
+      ],
+      "cover": "mods/naruto-girls/cover.png",
+      "sha256": "4c29be0f6064c3bedbea3ed570a48b82fc46a48cc11720eb2536ed0fb0fa2a3c",
+      "size": 22411899,
+      "source": "https://discord.com/channels/1568321933768921212/1584239128533274725",
+      "focus": "50% 45%",
+      "file": "mods/naruto-girls/naruto_girls.iobmod"
     },
     {
       "kind": "script",

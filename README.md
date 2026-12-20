@@ -75,6 +75,15 @@ If a pack is broken, the game imports it disabled and shows the error. Official 
 
 **Updated (2026-12-11):** New pack from the Sable Mod Discord thread (09:13 Europe/Warsaw), posted as `sable_mod.iobmod` with a request to update the mod. Adds Sable's missing pictures (portrait, full-body, sitting and back sprites), which were absent from the first upload, so her images now show in game; also switches her outfit mode from "player" to "single". Pack sha256 `24c4f2bb151c163aca6a69ee1a7b3d25f249d0f86abd4cbabdfcebd214ef9fec`.
 
+### Naruto Girls
+- Author: **ikiki** (`amadesu56`)
+- Version: `2026.12.20` (date of the Discord upload; the pack itself has no version field)
+- Girls: Sakura (18), Ino (18), Hinata (18), Tsunade (51) — dating + living chair; Anko (28), Kurenai (32), Samui (29), Shizune (31), Temari (19), Ten-Ten (18), Mei Terumi (31), Karui (18) — living chair only
+- Rooms: Konoha, Training Grounds, Hokage's Office, Konoha Hospital, Hyuuga Clan Dojo, Yamanaka Flower Shop, Sakura's Apartment, Ino's Apartment, Hinata's Bedroom, Tsunade's Apartment
+- File: [`mods/naruto-girls/naruto_girls.iobmod`](mods/naruto-girls/naruto_girls.iobmod) (21.4 MB)
+- Source: [Naruto Girls Mod thread](https://discord.com/channels/1568321933768921212/1584239128533274725)
+- Custom music from the Naruto OST, custom fart sounds for the dateable girls, minigames, nurse outfits (Sakura, Tsunade), bikini outfits for the dateable girls and Sakura's mission outfit.
+
 ## Script mods
 
 Script mods are JavaScript files that change the game itself (new characters made in code, scenes, rule changes). They need In One Breath **v52.0x** or later and are installed from **Modding Studio > Online mods** (cards marked **SCRIPT**). Older games ignore these entries.
