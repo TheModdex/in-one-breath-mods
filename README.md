@@ -96,13 +96,13 @@ These mods were copied from the public In One Breath Discord with credit to thei
 
 ### Sammi (script)
 - Author: **festive4448** (`festive4448`)
-- Version: `2026.12.14` (date of the Discord upload; needs game `52.0` or later)
+- Version: `2026.12.21` (date of the Discord upload; needs game `52.0` or later)
 - Characters: Sammi
 - Runs in: main
-- Files: [`sammi_art.js`](mods/sammi/sammi_art.js) (1.4 MB), [`sammi_mod.js`](mods/sammi/sammi_mod.js) (77 KB)
-- Source: [Discord post](https://discord.com/channels/1568321933768921212/1575127335169171567/1575127335169171567)
+- Files: [`sammi_art.js`](mods/sammi/sammi_art.js) (2.2 MB), [`sammi_mod.js`](mods/sammi/sammi_mod.js) (102 KB)
+- Source: [Discord post](https://discord.com/channels/1568321933768921212/1575127335169171567/1575127335169171567) · [Dec 21 update](https://discord.com/channels/1568321933768921212/1584604373990768771/1584604373990768771)
 - Takedown on request.
-- Adds Sammi, a streamer, as a new dating character with her own schedule, scenes and pictures.
+- Adds Sammi, a streamer, as a new dating character with her own schedule, scenes, date night event (with the date voucher), sleepover bed art and pictures.
 
 ### Balance (script)
 - Author: **festive4448** (`festive4448`)
@@ -116,23 +116,23 @@ These mods were copied from the public In One Breath Discord with credit to thei
 
 ### Scarlet (script)
 - Author: **festive4448** (`festive4448`)
-- Version: `2026.12.14` (date of the Discord upload; needs game `52.0` or later)
+- Version: `2026.12.21` (date of the Discord upload; needs game `52.0` or later)
 - Characters: Scarlet
 - Runs in: main
-- Files: [`scarlet_art.js`](mods/scarlet/scarlet_art.js) (1.5 MB), [`scarlet_mod.js`](mods/scarlet/scarlet_mod.js) (98 KB)
-- Source: [Discord post](https://discord.com/channels/1568321933768921212/1576683314796953660/1576683314796953660)
+- Files: [`scarlet_art.js`](mods/scarlet/scarlet_art.js) (1.7 MB), [`scarlet_mod.js`](mods/scarlet/scarlet_mod.js) (100 KB)
+- Source: [Discord post](https://discord.com/channels/1568321933768921212/1576683314796953660/1576683314796953660) · [Dec 21 update](https://discord.com/channels/1568321933768921212/1584604373990768771/1584604373990768771)
 - Takedown on request.
-- Adds Scarlet, 30, a rude, self-centred and entitled customer who turns up only in the Living Chair job.
+- Adds Scarlet, 30, a rude, self-centred and entitled customer who turns up only in the Living Chair job, plus sleepover bed art and sleep lines.
 
 ### Victoria (script)
 - Author: **festive4448** (`festive4448`)
-- Version: `2026.12.14` (date of the Discord upload; needs game `52.0` or later)
+- Version: `2026.12.21` (date of the Discord upload; needs game `52.0` or later)
 - Characters: Victoria
 - Runs in: main
-- Files: [`victoria_art.js`](mods/victoria/victoria_art.js) (2.4 MB), [`victoria_mod.js`](mods/victoria/victoria_mod.js) (139 KB)
-- Source: [Discord post](https://discord.com/channels/1568321933768921212/1582017143417872505/1582019981590401026)
+- Files: [`victoria_art.js`](mods/victoria/victoria_art.js) (3.3 MB), [`victoria_mod.js`](mods/victoria/victoria_mod.js) (161 KB)
+- Source: [Discord post](https://discord.com/channels/1568321933768921212/1582017143417872505/1582019981590401026) · [Dec 21 update](https://discord.com/channels/1568321933768921212/1584604373990768771/1584604373990768771)
 - Takedown on request.
-- Adds Victoria Sieger, 35, who works the front desk at the IronHer gym. She was once Rin's volleyball captain. Gym actions, workouts and a volleyball rally with her.
+- Adds Victoria Sieger, 35, who works the front desk at the IronHer gym. She was once Rin's volleyball captain. Gym actions, workouts, a volleyball rally, date night event (with the date voucher) and sleepover bed art.
 
 ### Rin: Energy Drinks (script)
 - Author: **festive4448** (`festive4448`)
@@ -143,6 +143,16 @@ These mods were copied from the public In One Breath Discord with credit to thei
 - Source: [Discord post](https://discord.com/channels/1568321933768921212/1582017143417872505/1582019981590401026)
 - Takedown on request.
 - Rin, the goth trainer at IronHer, runs on black-cherry energy drinks. Adds energy drink and burp scenes for Rin wherever she is, with sounds. No new pictures.
+
+### Pyjamas (script)
+- Author: **festive4448** (`festive4448`)
+- Version: `2026.12.21` (date of the Discord upload; needs game `52.0` or later)
+- Characters: Akane, Kyoko, Yuki, Hana, Rin
+- Runs in: main
+- Files: [`pyjamas_art.js`](mods/pyjamas/pyjamas_art.js) (829 KB), [`pyjamas_mod.js`](mods/pyjamas/pyjamas_mod.js) (6 KB)
+- Source: [Discord post](https://discord.com/channels/1568321933768921212/1584604373990768771/1584604373990768771)
+- Takedown on request.
+- Adds sleepwear for the five original girls (Akane, Kyoko, Yuki, Hana and Rin) with new front, back and sitting pictures. They change into pyjamas automatically at night at home or on sleepovers, and Pyjamas is added to the Outfit menu.
 
 ### Skunk Mod (script)
 - Author: **Anon1495** (`anon1495_`)

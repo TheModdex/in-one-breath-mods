@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-20T17:22:52.126212+01:00",
+  "generated": "2026-12-21T17:35:35.188461+01:00",
   "gameMin": "50.4.33",
   "mods": [
     {
@@ -191,7 +191,7 @@
       "name": "Sammi",
       "author": "festive4448",
       "authorDiscord": "festive4448",
-      "version": "2026.12.14",
+      "version": "2026.12.21",
       "gameMin": "52.0",
       "testedOn": [
         "v52.0x"
@@ -200,7 +200,7 @@
       "targets": [
         "main"
       ],
-      "description": "Adds Sammi, a streamer, as a new dating character with her own schedule, scenes and pictures.",
+      "description": "Adds Sammi, a streamer, as a new dating character with her own schedule, scenes, date night event, sleepover bed art and pictures.",
       "tags": [
         "dating",
         "character",
@@ -216,8 +216,8 @@
           "targets": [
             "main"
           ],
-          "sha256": "8d32c53ea2d01cb91d8844a0f0ea8ae74902e4b19d145a6a9b8330bcf37382d2",
-          "size": 1459244
+          "sha256": "c894b372a6ff62af59cdf20f6b300b93dfb9d1ddde60bfac3dea1cf85148bec6",
+          "size": 2324140
         },
         {
           "path": "mods/sammi/sammi_mod.js",
@@ -225,16 +225,16 @@
           "targets": [
             "main"
           ],
-          "sha256": "96bba733cef440ad44b456ec0537a900616d23d527156a55e01ba07c4a61a196",
-          "size": 78581
+          "sha256": "387df9c7a579e43bbcac9eb0371babc34bb1c73b19f967dcd8b02df16ac45a31",
+          "size": 104744
         }
       ],
-      "size": 1537825,
+      "size": 2428884,
       "source": "https://discord.com/channels/1568321933768921212/1575127335169171567",
       "sourceMessage": "https://discord.com/channels/1568321933768921212/1575127335169171567/1575127335169171567",
       "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
       "saveNotes": "Saves made with Sammi keep her progress; if you remove the mod, her saved data is simply unused.",
-      "releasedAt": "2026-12-14T14:02:36+01:00",
+      "releasedAt": "2026-12-21T17:12:03+01:00",
       "addedAt": "2026-12-14T15:53:41+01:00",
       "cover": "mods/sammi/cover.png",
       "focus": "50% 0%"
@@ -287,7 +287,7 @@
       "name": "Scarlet",
       "author": "festive4448",
       "authorDiscord": "festive4448",
-      "version": "2026.12.14",
+      "version": "2026.12.21",
       "gameMin": "52.0",
       "testedOn": [
         "v52.0x"
@@ -296,7 +296,7 @@
       "targets": [
         "main"
       ],
-      "description": "Adds Scarlet, 30, a rude, self-centred and entitled customer who turns up only in the Living Chair job.",
+      "description": "Adds Scarlet, 30, a rude, self-centred and entitled customer who turns up only in the Living Chair job, plus sleepover bed art and sleep lines.",
       "tags": [
         "living-chair",
         "character"
@@ -311,8 +311,8 @@
           "targets": [
             "main"
           ],
-          "sha256": "807026fdfcbd25e18f4524bb9ceff233ecca54cd29b4a614d87c06113a0d7c90",
-          "size": 1617901
+          "sha256": "cc503260d54abc9d7f87aeabde7f907493e9c84d54ab940e2b3a88f72628ff2b",
+          "size": 1785091
         },
         {
           "path": "mods/scarlet/scarlet_mod.js",
@@ -320,16 +320,16 @@
           "targets": [
             "main"
           ],
-          "sha256": "a9a2b04155e07d98cd6601e8f6972fbd6839399880b604ee6e42c0d5d6a9d4c9",
-          "size": 99892
+          "sha256": "d53b75ad258c6641fbf570a766641e550bfb08d33c55ec10cdf3d267694e8a71",
+          "size": 102738
         }
       ],
-      "size": 1717793,
+      "size": 1887829,
       "source": "https://discord.com/channels/1568321933768921212/1576683314796953660",
       "sourceMessage": "https://discord.com/channels/1568321933768921212/1576683314796953660/1576683314796953660",
       "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
       "saveNotes": "Existing saves work.",
-      "releasedAt": "2026-12-14T14:02:36+01:00",
+      "releasedAt": "2026-12-21T17:12:03+01:00",
       "addedAt": "2026-12-14T15:53:41+01:00",
       "cover": "mods/scarlet/cover.png",
       "focus": "50% 12%"
@@ -341,7 +341,7 @@
       "name": "Victoria",
       "author": "festive4448",
       "authorDiscord": "festive4448",
-      "version": "2026.12.14",
+      "version": "2026.12.21",
       "gameMin": "52.0",
       "testedOn": [
         "v52.0x"
@@ -350,7 +350,7 @@
       "targets": [
         "main"
       ],
-      "description": "Adds Victoria Sieger, 35, who works the front desk at the IronHer gym. She was once Rin's volleyball captain. Gym actions, workouts and a volleyball rally with her.",
+      "description": "Adds Victoria Sieger, 35, who works the front desk at the IronHer gym. She was once Rin's volleyball captain. Gym actions, workouts, a volleyball rally, date night event and sleepover bed art.",
       "tags": [
         "dating",
         "character",
@@ -366,8 +366,8 @@
           "targets": [
             "main"
           ],
-          "sha256": "96bcc6365f13244cb502e71d3704969af8d3d3b2c6e620dce0ab11d4ce1de03e",
-          "size": 2553179
+          "sha256": "ea72390981f458605739ec2aafa23d17fa86e6b63b628395347b26ad29050c27",
+          "size": 3505869
         },
         {
           "path": "mods/victoria/victoria_mod.js",
@@ -375,16 +375,16 @@
           "targets": [
             "main"
           ],
-          "sha256": "3b477f73016525ae06c7db11e42ae85774ae212fe7aae1b1277255ca1ee9fd51",
-          "size": 142518
+          "sha256": "1982cedd243e8d748238b250d957a4690e34c044af166aa1cc39a8130ad4aced",
+          "size": 164668
         }
       ],
-      "size": 2695697,
+      "size": 3670537,
       "source": "https://discord.com/channels/1568321933768921212/1582017143417872505",
       "sourceMessage": "https://discord.com/channels/1568321933768921212/1582017143417872505/1582019981590401026",
       "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
       "saveNotes": "Existing saves work.",
-      "releasedAt": "2026-12-14T14:02:36+01:00",
+      "releasedAt": "2026-12-21T17:12:03+01:00",
       "addedAt": "2026-12-14T15:53:41+01:00",
       "cover": "mods/victoria/cover.png",
       "focus": "50% 12%"
@@ -442,6 +442,65 @@
       "addedAt": "2026-12-14T15:53:41+01:00",
       "cover": "mods/rin-energy-drinks/cover.png",
       "focus": "50% 25%"
+    },
+    {
+      "kind": "script",
+      "loader": 1,
+      "id": "pyjamas",
+      "name": "Pyjamas",
+      "author": "festive4448",
+      "authorDiscord": "festive4448",
+      "version": "2026.12.21",
+      "gameMin": "52.0",
+      "testedOn": [
+        "v52.0x"
+      ],
+      "order": 55,
+      "targets": [
+        "main"
+      ],
+      "description": "Adds sleepwear for the five original girls (Akane, Kyoko, Yuki, Hana and Rin) with new front, back and sitting pictures. They change into pyjamas automatically at night at home or on sleepovers, and Pyjamas is added to the Outfit menu.",
+      "tags": [
+        "outfits",
+        "sleepwear",
+        "art"
+      ],
+      "girls": [
+        "Akane",
+        "Kyoko",
+        "Yuki",
+        "Hana",
+        "Rin"
+      ],
+      "files": [
+        {
+          "path": "mods/pyjamas/pyjamas_art.js",
+          "role": "art",
+          "targets": [
+            "main"
+          ],
+          "sha256": "b389507dc57b0ada79746a38bc76bd1c5ebf96c74714484c7146001163580186",
+          "size": 848904
+        },
+        {
+          "path": "mods/pyjamas/pyjamas_mod.js",
+          "role": "code",
+          "targets": [
+            "main"
+          ],
+          "sha256": "10a785e9e91df249fa54214383bc473ea54788e231fd6fb098968508252766d9",
+          "size": 6270
+        }
+      ],
+      "size": 855174,
+      "source": "https://discord.com/channels/1568321933768921212/1584604373990768771",
+      "sourceMessage": "https://discord.com/channels/1568321933768921212/1584604373990768771/1584604373990768771",
+      "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
+      "saveNotes": "Existing saves work.",
+      "releasedAt": "2026-12-21T17:12:03+01:00",
+      "addedAt": "2026-12-21T17:35:14+01:00",
+      "cover": "mods/pyjamas/cover.png",
+      "focus": "50% 15%"
     },
     {
       "kind": "script",

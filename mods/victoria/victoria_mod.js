@@ -1249,3 +1249,219 @@
     };
   }
 })();
+
+/* =====================================================================================
+   🛏️ Victoria's bed picture (sleepovers + the bed massage zones) and her own sleep lines
+   ===================================================================================== */
+(function () {
+  'use strict';
+  if (window.__victoriaBedMod) return; window.__victoriaBedMod = 1;
+  const ID = 'victoria', G = (n) => { try { return (0, eval)(n); } catch (e) { return undefined; } };
+  const BED = { victoria: {
+      zones: { back: [.38, .33], butt: [.58, .55], thighs: [.62, .75], calves: [.78, .62], feet: [.85, .55], sheet: [.75, .30] },
+      txt: { talk: [`"…no phones in my lecture hall… mm…"`, `"…bump, set… SPIKE…"`, `"…cite your SOURCES…"`, `Victoria fell asleep with her glasses on again. They're slowly sliding down her nose with every snore.`],
+        cud: `Victoria rolls toward you in her sleep and pulls you in against her, firm, like a teammate after a win. "Good hustle," she mumbles.`,
+        roll: `Victoria shifts in her sleep and starts rolling over onto your side!`,
+        m: { base: `"Morning. Coffee's in the pot. I have a lecture at nine, so we're doing this quickly."`, cud: `"Did I… hold onto you all night? That's… I'll just get the coffee." She's blushing behind the mug.`, free: `"You wriggled free? Good footwork. Points for agility."`, farts: `"Whatever you heard last night, we are not discussing it before I've had coffee. Or after."`, out: `"You spent the night on the very edge? It's a queen. There's room. Sit closer to the net next time."`, squish: `"I dreamt I was sitting on a little squeaky volleyball… that was YOU? Oh no. Are you okay?"` } }
+    } };
+  const B = BED[ID]; let tries = 0;
+  (function install() {
+    const IMG = G('IMG'), GIRLS = G('GIRLS'), SL = G('SL_TXT'), BDZ = G('BDZ'), GUST = G('GUST'), GD = G('GUST_DEF'), art = (window.__ART || {})[ID + '_bed'];
+    if (!(IMG && GIRLS && GIRLS[ID] && SL && BDZ && art)) { if (tries++ < 120) setTimeout(install, 500); return; }
+    IMG['bd_' + ID] = art; BDZ[ID] = Object.assign({}, B.zones);
+    const pt = [B.zones.butt[0], B.zones.butt[1]]; if (GD) GD['bd_' + ID] = pt.slice(); if (GUST) GUST['bd_' + ID] = pt.slice();
+    SL[ID] = JSON.parse(JSON.stringify(B.txt));
+    try { if (typeof G('bdzSync') === 'function') G('bdzSync')(); } catch (e) {}
+    // a fresh girl can have no hygiene value yet ("Fart sauna NaN" in the sleepover)
+    const _ss = G('sleepScene'); if (typeof _ss === 'function') { window['__' + ID + 'Sleep'] = function (g) { try { if (g === ID && typeof S !== 'undefined' && S) { S.hyg = S.hyg || {}; const h = G('hyg'); if (!(typeof h === 'function' && isFinite(h(ID)))) S.hyg[ID] = 70; } } catch (e) {} return _ss.apply(this, arguments); }; (0, eval)('sleepScene=window.__' + ID + 'Sleep'); }
+  })();
+})();
+
+/* =====================================================================================
+   VICTORIA · 💕 THE DATE: "I've still got it"
+   First date: the game's own 💕 button at ❤80 (needs a 📱 date permit). After that, "🏐 Another date night"
+   at her flat in the evening (also needs a permit).
+   1) 🍔 The bar, in her ribbed knit dress: she eats like she's still in training. Egg her on, or don't.
+   2) 🏐 The walk home: a pickup game on the park's sand court. She plays in her dress, barefoot, and the
+      students can't believe it. "Do you play professionally?!" She doesn't. She never did after college.
+      But for one night she's got it, and her Confidence jumps.
+   3) 🏠 Home, wiped out, down to her underwear: "My legs are done. I need to rest them. On you."
+      💦 The sweaty sit: a heavy dinner + a hard game in a dress that doesn't breathe. A high smell floor from the
+      start, lots of small ones early (too soon after dinner), and SWEAT ON YOUR SCREEN: it fogs and drips the
+      longer she sits, hides her tells, and stays on your face afterwards until you wipe it off.
+   ===================================================================================== */
+(function () {
+  'use strict';
+  if (window.__vicDateMod) return; window.__vicDateMod = 1;
+  const ID = 'victoria';
+  const G = (n) => { try { return (0, eval)(n); } catch (e) { return undefined; } };
+  const rnd = (a) => a[Math.floor(Math.random() * a.length)];
+  const warn = (...a) => { try { console.warn('[Victoria date]', ...a); } catch (e) {} };
+  const hasS = () => { try { return typeof S !== 'undefined' && !!S; } catch (e) { return false; } };
+  const A = () => window.__ART || {};
+  const CONFIG = {
+    sit: { limit: 75, smellFloor: 62, early: 22, earlyEvery: [2.5, 4.5], earlyDmg: 0.55 },   // the date sit
+    sweat: { perSec: 1.4, max: 100, wipeMins: 5, fadePerHour: 12 },                          // the sweat on your screen
+    hearts: { game: 4, sit: 6, tap: 2 }, conf: { game: 15, sit: 5 }
+  };
+  const say = (t) => G('say')('Victoria', t);
+  const sayAs = (who, t) => G('say')(who, t);
+  const next = () => G('waitNext')();
+  const choose = (o) => G('waitChoice')(o);
+  const delta = (k, v) => { try { G('delta')(k, v); } catch (e) {} };
+  const conf = (v) => { try { const C = window.VICTORIA && VICTORIA.CM; if (C) C.set(Math.min(100, C.get() + v)); } catch (e) {} };
+  const N = () => window.NAUSEA || null;
+
+  /* ---------- art ---------- */
+  function installArt() {
+    const IMG = G('IMG'), GUST = G('GUST'), ZDM = (window.__v43zd && __v43zd.ZDM) || G('ZDM'); if (!IMG) return false;
+    const a = A(), put = (k, v) => { if (v) IMG[k] = v; };
+    put('fb_' + ID + '_date', a.victoria_23_dateFront); put('bk_' + ID + '_date', a.victoria_24_dateBack);
+    put('fb_' + ID + '_sweat', a.victoria_25_sweatFront); put('bk_' + ID + '_sweat', a.victoria_26_sweatBack);
+    put('zk_' + ID + '_sweat', a.victoria_27_sweatSit);
+    if (IMG['zk_' + ID + '_casual'] && !IMG['zk_' + ID + '_date']) IMG['zk_' + ID + '_date'] = IMG['zk_' + ID + '_casual'];
+    if (GUST) { GUST['fb_' + ID + '_date'] = [0.53, 0.5]; GUST['bk_' + ID + '_date'] = [0.45, 0.5]; GUST['fb_' + ID + '_sweat'] = [0.55, 0.5]; GUST['bk_' + ID + '_sweat'] = [0.42, 0.5];
+      GUST['zk_' + ID + '_sweat'] = [0.5, 0.77]; if (GUST['zk_' + ID + '_casual']) GUST['zk_' + ID + '_date'] = GUST['zk_' + ID + '_casual'].slice(); }
+    try { if (ZDM) { ZDM.bk = ZDM.bk || {}; ZDM.zkw = ZDM.zkw || {}; ZDM.bk['bk_' + ID + '_date'] = [0.45, 0.52, 0.7]; ZDM.bk['bk_' + ID + '_sweat'] = [0.42, 0.52, 0.7]; ZDM.zkw['zk_' + ID + '_sweat'] = [1, 1, 1, 1, 1]; } } catch (e) {}
+    try { const C = G('ZKCAL_DEF'), src = C && (C['zk_karolina|mini'] || C['zk_lana|mini']); if (src) C['zk_' + ID + '_sweat|mini'] = Object.assign({}, src, { bx: 0.5, by: 0.77 }); } catch (e) {}
+    try { const OUTN = G('OUTN'); if (OUTN) { if (!OUTN.date) OUTN.date = '💕 Date night'; if (!OUTN.sweat) OUTN.sweat = '💦 After the game'; } } catch (e) {}
+    return true;
+  }
+
+  /* ---------- 💦 sweat on your screen ---------- */
+  function sweatLvl() { return hasS() ? (S.vicSweat || 0) : 0; }
+  function sweatDraw() {
+    let el = document.getElementById('vicSweat'); const v = sweatLvl();
+    if (v <= 0.5) { if (el) el.remove(); return; }
+    if (!document.getElementById('vicSweatCss')) { const st = document.createElement('style'); st.id = 'vicSweatCss';
+      st.textContent = `#vicSweat{position:fixed;inset:0;pointer-events:none;z-index:25000;transition:opacity .6s}
+#vicSweat .fog{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(255,255,255,0) 38%,rgba(236,232,220,.55) 78%,rgba(226,220,204,.85) 100%);backdrop-filter:blur(1.5px)}
+#vicSweat .d{position:absolute;width:9px;height:14px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.95),rgba(220,230,235,.55) 45%,rgba(160,175,180,.35) 75%,rgba(120,130,135,.2));box-shadow:0 1px 2px rgba(0,0,0,.15);animation:vicDrip linear infinite}
+#vicSweat .d::after{content:'';position:absolute;left:3px;top:-18px;width:3px;height:20px;border-radius:2px;background:linear-gradient(rgba(220,230,235,0),rgba(220,230,235,.45))}
+@keyframes vicDrip{0%{transform:translateY(-10px)}100%{transform:translateY(55vh)}}`;
+      document.head.appendChild(st); }
+    if (!el) { el = document.createElement('div'); el.id = 'vicSweat'; el.innerHTML = '<div class="fog"></div>'; document.body.appendChild(el); }
+    el.style.opacity = Math.min(1, v / 70).toFixed(2);
+    const want = Math.round(4 + v / 6), have = el.querySelectorAll('.d').length;
+    for (let k = have; k < want; k++) { const d = document.createElement('div'); d.className = 'd';
+      const edge = Math.random(); d.style.left = (edge < 0.5 ? Math.random() * 22 : 78 + Math.random() * 22) + 'vw'; d.style.top = (Math.random() * 45) + 'vh';
+      d.style.animationDuration = (5 + Math.random() * 7) + 's'; d.style.animationDelay = (-Math.random() * 8) + 's'; el.appendChild(d); }
+  }
+  function setSweat(v) { if (!hasS()) return; S.vicSweat = Math.max(0, Math.min(CONFIG.sweat.max, v)); sweatDraw(); }
+  async function wipe() { setSweat(0); G('say')('💦', `You find a towel and wipe Victoria off your face. It takes a while. It takes two towels.`); await next(); return { mins: CONFIG.sweat.wipeMins }; }
+
+  /* ---------- 💕 the date ---------- */
+  const DATE_CD = 3;   // days between date nights
+  function nightPark(on) {   // the park picture is daytime: make it night for the walk home
+    try { let st = document.getElementById('vicNightCss'); if (!st) { st = document.createElement('style'); st.id = 'vicNightCss';
+        st.textContent = 'body.vicNightPark #sceneBg{filter:brightness(.38) saturate(.7) hue-rotate(-14deg) contrast(1.08)!important;transition:filter .8s}' +
+          '#vicFlood{position:fixed;inset:0;pointer-events:none;z-index:1;background:radial-gradient(ellipse 40% 55% at 30% 0%,rgba(255,244,200,.30),transparent 70%),radial-gradient(ellipse 40% 55% at 72% 0%,rgba(255,244,200,.26),transparent 70%),linear-gradient(180deg,rgba(10,18,48,.35),rgba(10,14,30,.15));mix-blend-mode:screen;transition:opacity .8s}';
+        document.head.appendChild(st); }
+      document.body.classList.toggle('vicNightPark', !!on);
+      let f = document.getElementById('vicFlood'); const bg = document.getElementById('sceneBg');
+      if (on && !f && bg && bg.parentNode) { f = document.createElement('div'); f.id = 'vicFlood'; const cs = getComputedStyle(bg); f.style.position = cs.position === 'fixed' ? 'fixed' : 'absolute'; f.style.zIndex = cs.zIndex === 'auto' ? '0' : cs.zIndex; bg.parentNode.insertBefore(f, bg.nextSibling); }
+      if (!on && f) f.remove();
+    } catch (e) {}
+  }
+  async function dateNight() {
+    try { S.vicLastDate = S.day || 0; } catch (e) {}
+    const D = (S.vicDate = S.vicDate || { n: 0 }); D.n++; const first = D.n === 1;
+    const loc0 = S.loc; let food = 0;
+    window.__vicAt = 'bar'; window.__vicForceOutfit = 'date'; S.loc = 'bar';
+    try {
+      try { G('renderAll')(); } catch (e) {}
+      // 1) the bar
+      say(first ? `Victoria's waiting at the bar in a ribbed knit dress and heels, glasses on, hair up. She stands when she sees you, sits, stands again. "Hi. I dressed up. Is it too much? It's too much." It's not too much.`
+        : `Victoria's already at the bar in the knit dress, glasses on, and she's already ordered for both of you. "I was hungry. I'm always hungry. You know this about me by now."`);
+      await next();
+      say(`She reads the menu like a playbook. "Double burger. Loaded fries. And the wings." She looks up. "I used to burn four thousand calories a day. My stomach never got the memo that I stopped."`);
+      let i = await choose([`"Get the nachos too."`, `"That's plenty."`]);
+      if (i === 0) { food = 1; say(`"The nachos TOO?" Her eyes light up behind her glasses. "You're a bad influence. I love it." She eats every bite, and some of yours.`); }
+      else say(`"Probably for the best." She still steals three of your fries. "Tax."`);
+      await next();
+      say(`Over dessert she tells you about college: two-a-day practices, the conference final, the knee that never quite came back. She's laughing, but she's turning her glass round and round. "I haven't touched a ball in years. Isn't that stupid?"`);
+      i = await choose([`"It's not stupid. You just stopped."`, `"Bet you've still got it."`]);
+      delta(ID, 2); say(i === 0 ? `"I just stopped," she repeats, quietly. "Yeah." She smiles at you like you said something much bigger.` : `"Oh, I absolutely do NOT still have it." She says it fast. Like she's been told so. Like she's the one who told her.`);
+      await next();
+
+      // 2) the walk home: a pickup game
+      window.__vicAt = 'park'; S.loc = 'park'; try { G('renderAll')(); } catch (e) {} nightPark(1);
+      say(`On the walk home you pass the park's sand court. The floodlights are on and a gang of students is playing pickup, five on four. One of them shouts over: "Hey! You guys wanna make it even?"\n\nVictoria looks at the court. Then at her dress. Then at her heels.`);
+      i = await choose([`"Go on. I'll hold your shoes."`, `"You're in a dress…"`]);
+      say(i === 0 ? `She hands you her heels without a word, pushes her glasses up her nose, and walks onto the sand.` : `"I'm in a dress," she agrees, and kicks off her heels anyway. "Hold these."`);
+      await next();
+      const RALLY = [
+        [`First point: the ball comes straight at her. She digs it up out of the sand like it's nothing, in a knit dress, barefoot.`, [`Cheer like an idiot`, `Call "MINE!" for her`]],
+        [`They're testing her now: a hard serve, right at the line. She doesn't even move her feet. She just bumps it to the setter, perfectly.`, [`Keep score out loud`, `Shout "THAT'S MY DATE!"`]],
+        [`Match point. The setter puts it up, high and slow. Victoria takes three steps, jumps higher than anyone on the court has any right to expect, and SPIKES it.`, [`Lose your mind`, `Stand there with her shoes, speechless`]]
+      ];
+      for (const [t, o] of RALLY) { say(t); await choose(o); }
+      say(`The ball craters the sand. Nobody on the other side even moves.\n\nShe lands, breathing hard. Her dress is soaked through, dark patches everywhere, sand to her knees, glasses steamed up. She's grinning like you've never seen her grin.`);
+      window.__vicForceOutfit = 'sweat'; try { G('renderAll')(); } catch (e) {}
+      await next();
+      sayAs('A student', `"WHOA. Do you play PROFESSIONALLY?!"`);
+      await next();
+      say(`Victoria laughs, pushing her glasses up her sweaty nose. "…No. College. A long time ago."\n\nThe kid shakes his head. "You should, though. Seriously."\n\nShe walks back to you with her heels dangling from one finger, still breathing hard, and says, very quietly, mostly to herself: "…I've still got it."`);
+      delta(ID, CONFIG.hearts.game); conf(CONFIG.conf.game);
+      await next();
+
+      // 3) home
+      nightPark(0); window.__vicAt = null; S.loc = 'h_' + ID; window.__vicForceOutfit = 'sweat'; try { G('renderAll')(); } catch (e) {}
+      say(`Back at hers she peels the soaked dress off on the way through the door, down to her underwear and an old team T-shirt, and collapses onto the sofa. Onto you.\n\n"My legs are DONE." She sighs and doesn't move. "I need to rest them. On you. For a while." She's still steaming. She's still talking about the spike.`);
+      await next();
+      // the sweaty sit
+      window.__vicSweatSit = { food };
+      let iv = null, nextEarly = 3, startSweat = sweatLvl();
+      iv = setInterval(() => { try {
+          const Z = G('ZK'), P = window.__zkPriv; if (!Z || Z.done || !P || Z.phase !== 'sit') return;
+          Z.smell = Math.max(Z.smell || 0, CONFIG.sit.smellFloor + (food ? 8 : 0));
+          const t = P.sit || 0;
+          setSweat(Math.max(sweatLvl(), startSweat + t * CONFIG.sweat.perSec));
+          if (t < CONFIG.sit.early && t >= nextEarly) { nextEarly = t + CONFIG.sit.earlyEvery[0] + Math.random() * (CONFIG.sit.earlyEvery[1] - CONFIG.sit.earlyEvery[0]);
+            const k = window.__zkDmg; window.__zkDmg = CONFIG.sit.earlyDmg; try { G('zkFart')(); } finally { window.__zkDmg = k; }
+            try { G('zkMsg')(rnd([`A small one. Her stomach is not happy about a sprint on top of a double burger.`, `Another little one. "…Sorry. Too soon after dinner. Way too soon."`, `Her stomach gurgles, loud, and something small escapes. She doesn't even stop talking about the spike.`])); } catch (e) {} }
+          if (Math.random() < 0.012) try { G('zkMsg')(rnd([`She's absolutely drenched. It's soaking into you.`, `"Did you SEE that spike?" She shifts, animated, replaying it with her whole body. You feel every bit of the replay.`, `Steam is literally rising off her.`, `"I've still got it," she murmurs, to nobody. She sounds so happy.`])); } catch (e) {}
+        } catch (e) {} }, 100);
+      let r = null;
+      try { r = await G('v433sit')(ID, 'h_' + ID, { src: 'vicdate', limit: CONFIG.sit.limit, title: '💦 Victoria: resting her legs', intro: `Victoria flops down on you, soaked through, heavy, happy and exhausted. "Just let me rest my legs." She's sweating buckets, she ate like a linebacker, and she played on a full stomach. Hold your breath when it counts. The sweat will fog your view the longer she stays.` }); }
+      finally { clearInterval(iv); window.__vicSweatSit = null; }
+      if (S.ended) return { mins: 0 };
+      const cr = (window.__zkLast || {}).cr;
+      if (r && r.win) { delta(ID, CONFIG.hearts.sit); conf(CONFIG.conf.sit);
+        say(`She finally stirs, stretches, and looks down at you, red-faced and dripping (most of it hers). "Oh my god. I sat on you for ages." She doesn't look sorry at all. "Best date I've had since college. Maybe ever." She kisses your sweaty forehead. "Same time next week? I'll bring a ball."`); }
+      else if (cr) say(`You black out somewhere between the spike replay and her stomach. You come round with Victoria kneeling over you, mortified, fanning you with a game program. "I'm so sorry. I'm SO sorry. I'm disgusting right now, I know I am." She's also still smiling. She can't help it.`);
+      else { delta(ID, CONFIG.hearts.tap); say(`You tap out, gasping. Victoria rolls off you, laughing, apologising. "Okay, yes, fair, I am a swamp right now." She throws you a towel. You're going to need it.`); }
+      await next();
+      say(`💦 Her sweat is still all over your face. It'll fade on its own, slowly, or you can wipe it off.`); await next();
+      S.flags = S.flags || {}; S.flags[ID + '_date'] = 1; window.__vicSweatSkip = 1;   // the date's own hours don't dry you off
+    } catch (e) { warn('date', e); }
+    finally { nightPark(0); window.__vicAt = null; window.__vicForceOutfit = null; if (S.loc === 'bar' || S.loc === 'park') S.loc = loc0; }
+    return { mins: 240 };
+  }
+
+  /* ---------- hooks ---------- */
+  let tries = 0;
+  (function install() {
+    const ok = typeof G('dateEv') === 'function' && typeof G('whereAt') === 'function' && typeof G('cond') === 'function' && G('GIRLS') && G('GIRLS')[ID] && installArt();
+    if (!ok) { if (tries++ < 120) setTimeout(install, 500); return; }
+    const _de = G('dateEv'); window.__vicDateEv = function (g) { if (g === ID) { try { if (S.inv && S.inv.pozwolenie > 0) S.inv.pozwolenie--; } catch (e) {} return dateNight(); } return _de.apply(this, arguments); }; (0, eval)('dateEv=window.__vicDateEv');
+    const _w = G('whereAt'); window.__vicWhere = function (g) { if (g === ID && window.__vicAt) return window.__vicAt; return _w.apply(this, arguments); }; (0, eval)('whereAt=window.__vicWhere');
+    // the sit after dinner: a full stomach, a hard game, a dress that doesn't breathe
+    const _c = G('cond'); window.__vicCond = function (g) { const r = _c.apply(this, arguments);
+      try { const F = window.__vicSweatSit; if (g === ID && F && r) { const o = Object.assign({}, r); o.gas = Math.min(5, (o.gas || 0) + 1 + (F.food ? 1 : 0)); o.smell = Math.min(4, (o.smell || 0) + 2); return o; } } catch (e) {}
+      return r; }; (0, eval)('cond=window.__vicCond');
+    // the sweat fades over time (you can't wipe it during a sit)
+    const _pt = G('passTime'); if (typeof _pt === 'function') { window.__vicPT = function (m) { const r = _pt.apply(this, arguments); try { if (window.__vicSweatSkip) { window.__vicSweatSkip = 0; } else if (sweatLvl() > 0 && m > 0) setSweat(sweatLvl() - CONFIG.sweat.fadePerHour * m / 60); } catch (e) {} return r; }; (0, eval)('passTime=window.__vicPT'); }
+    const _ra = G('renderActions'); window.__vicDateRA = function () { const r0 = _ra.apply(this, arguments);
+      try { if (!hasS() || S.ended) return r0; const box = document.getElementById('actions'); if (!box) return r0; sweatDraw();
+        if (sweatLvl() > 0.5 && !document.getElementById('aVicWipe')) { const b = document.createElement('button'); b.id = 'aVicWipe'; b.className = 'act'; b.setAttribute('data-noi18n', ''); b.textContent = `💦 Wipe Victoria's sweat off your face (${CONFIG.sweat.wipeMins} min)`; b.onclick = () => G('act')(wipe, 0); box.appendChild(b); }
+        if (S.loc === 'h_' + ID && S.flags && S.flags[ID + '_date'] && !document.getElementById('aVicDate')) { const h = (S.min || 0) / 60, d = S.daily || {}, permit = !!(S.inv && S.inv.pozwolenie > 0);
+          const home = G('present')(ID), wait = DATE_CD - ((S.day || 0) - (S.vicLastDate != null ? S.vicLastDate : -99));
+          if (h >= 17 && h < 21 && !d.vicDate && home) { const b = document.createElement('button'); b.id = 'aVicDate'; b.className = 'act'; b.setAttribute('data-noi18n', '');
+            b.textContent = wait > 0 ? `🏐 Another date night (she's free again in ${wait} day${wait > 1 ? 's' : ''})` : permit ? '🏐 Another date night (bar → the court → hers)' : '🏐 Another date night (needs 📱 a date permit)'; b.disabled = !permit || wait > 0;
+            b.onclick = () => G('act')(async () => { (S.daily = S.daily || {}).vicDate = 1; try { S.inv.pozwolenie--; } catch (e) {} return dateNight(); }, 0); box.appendChild(b); } }
+      } catch (e) {}
+      return r0; }; (0, eval)('renderActions=window.__vicDateRA');
+    window.VIC_DATE = { dateNight, CONFIG, setSweat, wipe };
+  })();
+})();

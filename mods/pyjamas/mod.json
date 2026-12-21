@@ -1,0 +1,60 @@
+{
+  "kind": "script",
+  "loader": 1,
+  "id": "pyjamas",
+  "name": "Pyjamas",
+  "author": "festive4448",
+  "authorDiscord": "festive4448",
+  "version": "2026.12.21",
+  "gameMin": "52.0",
+  "testedOn": [
+    "v52.0x"
+  ],
+  "order": 55,
+  "targets": [
+    "main"
+  ],
+  "description": "Adds sleepwear for the five original girls (Akane, Kyoko, Yuki, Hana and Rin) with new front, back and sitting pictures. They change into pyjamas automatically at night at home or on sleepovers, and Pyjamas is added to the Outfit menu.",
+  "tags": [
+    "outfits",
+    "sleepwear",
+    "art"
+  ],
+  "girls": [
+    "Akane",
+    "Kyoko",
+    "Yuki",
+    "Hana",
+    "Rin"
+  ],
+  "files": [
+    {
+      "path": "mods/pyjamas/pyjamas_art.js",
+      "role": "art",
+      "targets": [
+        "main"
+      ],
+      "sha256": "b389507dc57b0ada79746a38bc76bd1c5ebf96c74714484c7146001163580186",
+      "size": 848904
+    },
+    {
+      "path": "mods/pyjamas/pyjamas_mod.js",
+      "role": "code",
+      "targets": [
+        "main"
+      ],
+      "sha256": "10a785e9e91df249fa54214383bc473ea54788e231fd6fb098968508252766d9",
+      "size": 6270
+    }
+  ],
+  "size": 855174,
+  "source": "https://discord.com/channels/1568321933768921212/1584604373990768771",
+  "sourceMessage": "https://discord.com/channels/1568321933768921212/1584604373990768771/1584604373990768771",
+  "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
+  "saveNotes": "Existing saves work.",
+  "releasedAt": "2026-12-21T17:12:03+01:00",
+  "addedAt": "2026-12-21T17:35:14+01:00",
+  "cover": "mods/pyjamas/cover.png",
+  "focus": "50% 15%",
+  "notes": "Script mod (runs JavaScript in the game). Installed from the Online mods tab in v52.0x or later; older games ignore this entry."
+}

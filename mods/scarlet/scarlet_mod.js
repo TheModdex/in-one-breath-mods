@@ -1159,3 +1159,30 @@
     };
   }
 })();
+
+/* =====================================================================================
+   🛏️ Scarlet's bed picture (sleepovers + the bed massage zones) and her own sleep lines
+   ===================================================================================== */
+(function () {
+  'use strict';
+  if (window.__scarletBedMod) return; window.__scarletBedMod = 1;
+  const ID = 'scarlet', G = (n) => { try { return (0, eval)(n); } catch (e) { return undefined; } };
+  const BED = { scarlet: {
+      zones: { back: [.38, .35], butt: [.52, .63], thighs: [.55, .78], calves: [.80, .58], feet: [.88, .55], sheet: [.72, .25] },
+      txt: { talk: [`"…no, the OTHER card… the black one…"`, `"…put it on his tab… mm… all of it…"`, `"…darling, that's not a tip, that's an insult…"`, `Scarlet sleeps like a cat in a sunbeam: smug, spread out, and taking up two thirds of the bed.`],
+        cud: `Scarlet reaches for you in her sleep and pulls you close by the collar, like something she's already paid for. "Mine," she purrs, without opening her eyes.`,
+        roll: `Scarlet stretches luxuriously and starts rolling over onto your side!`,
+        m: { base: `"Good morning. Breakfast is on you. It always is."`, cud: `"I held you? How generous of me. That'll be extra."`, free: `"You slipped out of my arms? Nobody leaves early. Not without paying."`, farts: `"Whatever you think you heard last night, darling, a lady doesn't. And if she does, it's expensive."`, out: `"Clinging to the edge all night? It's a bed, not a ledge. Come closer next time. I don't bite. Much."`, squish: `"I dreamt I was sitting on something small and squeaky… that was YOU? How… convenient."` } }
+    } };
+  const B = BED[ID]; let tries = 0;
+  (function install() {
+    const IMG = G('IMG'), GIRLS = G('GIRLS'), SL = G('SL_TXT'), BDZ = G('BDZ'), GUST = G('GUST'), GD = G('GUST_DEF'), art = (window.__ART || {})[ID + '_bed'];
+    if (!(IMG && GIRLS && GIRLS[ID] && SL && BDZ && art)) { if (tries++ < 120) setTimeout(install, 500); return; }
+    IMG['bd_' + ID] = art; BDZ[ID] = Object.assign({}, B.zones);
+    const pt = [B.zones.butt[0], B.zones.butt[1]]; if (GD) GD['bd_' + ID] = pt.slice(); if (GUST) GUST['bd_' + ID] = pt.slice();
+    SL[ID] = JSON.parse(JSON.stringify(B.txt));
+    try { if (typeof G('bdzSync') === 'function') G('bdzSync')(); } catch (e) {}
+    // a fresh girl can have no hygiene value yet ("Fart sauna NaN" in the sleepover)
+    const _ss = G('sleepScene'); if (typeof _ss === 'function') { window['__' + ID + 'Sleep'] = function (g) { try { if (g === ID && typeof S !== 'undefined' && S) { S.hyg = S.hyg || {}; const h = G('hyg'); if (!(typeof h === 'function' && isFinite(h(ID)))) S.hyg[ID] = 70; } } catch (e) {} return _ss.apply(this, arguments); }; (0, eval)('sleepScene=window.__' + ID + 'Sleep'); }
+  })();
+})();

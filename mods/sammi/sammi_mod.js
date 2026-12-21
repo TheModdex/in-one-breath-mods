@@ -960,3 +960,245 @@
     };
   }
 })();
+
+/* =====================================================================================
+   SAMMI · 💕 THE DATE: "IRL stream, don't make it weird"   +   🛏️ her bed picture
+   First date: the game's own 💕 button at ❤80 (needs a 📱 date permit). After that, "📱 Another IRL stream"
+   at her flat in the evening (also needs a permit).
+   1) 🍸 The bar: her first ever IRL stream, phone on a gimbal, chat reading donations out loud.
+   2) 🏠 Back at hers (pyjamas): chat rates the date, then runs the night with polls.
+   3) 🛑 "FART IN HIS MOUTH!": she mutes, checks with you. Yes = big Sanity hit, Nausea, green lungs.
+      No = "Chat, that's a no." No penalty, ever.
+   4) 🪑 The date sit: "one match" (60 s)… and then chat's sub-train keeps adding +10 s, up to 120 s.
+      How many extensions depends on your Tolerance and lung capacity. If you agreed to "keep sitting"
+      with her (Limits mod: trust), the extensions are binding; otherwise you can tap out any time.
+   5) 💸 Your cut of the donations: take it, or "keep it, it's your stream" (❤ instead).
+   ===================================================================================== */
+(function () {
+  'use strict';
+  if (window.__sammiDateMod) return; window.__sammiDateMod = 1;
+  const ID = 'sammi';
+  const G = (n) => { try { return (0, eval)(n); } catch (e) { return undefined; } };
+  const rnd = (a) => a[Math.floor(Math.random() * a.length)];
+  const warn = (...a) => { try { console.warn('[Sammi date]', ...a); } catch (e) {} };
+  const hasS = () => { try { return typeof S !== 'undefined' && !!S; } catch (e) { return false; } };
+  const A = () => window.__ART || {};
+  const CONFIG = {
+    sit: { base: 60, step: 10, max: 120 },          // seconds: starts at 60, chat adds +10 s, never past 120
+    ext: { per_tol: 3, per_lung: 25 },              // +1 extension per 3 Tolerance levels and per 25 lung capacity over 100 (at least 1)
+    mouth: { sanity: 22, nausea: 30, dmg: 2.4 },    // the consented moment: a big one, survivable
+    pay: { perExt: 6, base: 10 },                   // your cut: 10 m + 6 m per extension you lasted
+    hearts: { yes: 8, no: 0, keep: 4, perExt: 1 }
+  };
+  const say = (t) => G('say')('Sammi', t);
+  const sayAs = (who, t) => G('say')(who, t);
+  const next = () => G('waitNext')();
+  const choose = (o) => G('waitChoice')(o);
+  const delta = (k, v) => { try { G('delta')(k, v); } catch (e) {} };
+  const N = () => window.NAUSEA || null;
+  const burp = (size) => { try { if (window.BURPKIT) BURPKIT.play({ who: ID, size: size || 'mid' }); } catch (e) {} };
+  const tolLvl = () => { try { return G('tolLvl')() || 0; } catch (e) { return 0; } };
+  const lungCap = () => { try { return S.lung || 100; } catch (e) { return 100; } };
+  const binding = () => { try { return !!(window.LIMITS && LIMITS.lv && LIMITS.lv(ID) === 'trust'); } catch (e) { return false; } };
+
+  /* ---------- art: date outfit + bed ---------- */
+  function installArt() {
+    const IMG = G('IMG'), GUST = G('GUST'), ZDM = G('ZDM'); if (!IMG) return false;
+    const a = A();
+    if (a.sammi_16_dateFront) { IMG['fb_' + ID + '_date'] = a.sammi_16_dateFront; if (GUST) GUST['fb_' + ID + '_date'] = [0.57, 0.67]; }
+    if (a.sammi_17_dateBack) { IMG['bk_' + ID + '_date'] = a.sammi_17_dateBack; if (GUST) GUST['bk_' + ID + '_date'] = [0.45, 0.66]; try { if (ZDM && ZDM.bk) ZDM.bk['bk_' + ID + '_date'] = [0.45, 0.68, 0.8]; } catch (e) {} }
+    if (IMG['zk_' + ID] && !IMG['zk_' + ID + '_date']) { IMG['zk_' + ID + '_date'] = IMG['zk_' + ID]; if (GUST && GUST['zk_' + ID]) GUST['zk_' + ID + '_date'] = GUST['zk_' + ID].slice(); }
+    // 🛏️ the bed (sleepovers + the bed massage zones) and her own sleep lines
+    const BDZ = G('BDZ'), SL = G('SL_TXT'), GD = G('GUST_DEF');
+    if (a.sammi_18_bed && BDZ && SL) {
+      IMG['bd_' + ID] = a.sammi_18_bed;
+      BDZ[ID] = { back: [.33, .40], butt: [.57, .50], thighs: [.62, .70], calves: [.78, .62], feet: [.90, .78], sheet: [.45, .88] };
+      if (GD) GD['bd_' + ID] = [.57, .50]; if (GUST) GUST['bd_' + ID] = [.57, .50];
+      SL[ID] = { talk: [`"…chat, I'm not lagging, YOU'RE lagging…"`, `"…mm… raid incoming… five more minutes…"`, `"…don't clip that. Don't you dare clip that…"`, `Sammi sleeps with her headphones still on, one ear cup humming a lo-fi playlist into the pillow.`],
+        cud: `Sammi reaches out in her sleep, hooks you in like a plushie and tucks you under her chin. "Mine," she mumbles. "Respawn denied."`,
+        roll: `Sammi sighs and starts rolling over onto your side!`,
+        m: { base: `"Mornin'. There's energy drinks in the fridge. That's breakfast. Don't argue."`, cud: `"…Did I grab you in my sleep? Ugh. Don't tell chat. Bad for the brand."`, free: `"You escaped my death grip? Respect. Nobody escapes the death grip."`, farts: `"If you heard anything last night, that was the PC fans. They're very loud. Shut up."`, out: `"You slept on the edge like a guest NPC? The bed's not lava. Mostly."`, squish: `"I dreamt I was sitting on a squeaky little controller… that was YOU?! Oh my god. Sorry. Kind of."` } };
+      try { if (typeof G('bdzSync') === 'function') G('bdzSync')(); } catch (e) {}
+    }
+    return true;
+  }
+  // a fresh girl can have no hygiene value yet ("Fart sauna NaN" in the sleepover)
+  function hygFix() { try { if (hasS()) { S.hyg = S.hyg || {}; const h = G('hyg'); if (!(typeof h === 'function' && isFinite(h(ID)))) S.hyg[ID] = 70; } } catch (e) {} }
+
+  /* ---------- 😗 her burp panel: the pout… then the burp ---------- */
+  function burpPanel(setup, end, size) {
+    const kiss = A().sammi_19_burpKiss, bp = A().sammi_20_burpBurp;
+    if (!kiss || !bp) { burp(size); return Promise.resolve(); }
+    if (!document.getElementById('sammiPanCss')) { const st = document.createElement('style'); st.id = 'sammiPanCss';
+      st.textContent = `#sammiPan{position:fixed;inset:0;z-index:30000;display:flex;align-items:center;justify-content:center;background:rgba(20,10,30,.55)}#sammiPan .card{width:min(560px,92vw);background:#1d1426;border:2px solid #9b5de5;border-radius:18px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.5)}#sammiPan img{width:100%;display:block;aspect-ratio:1/1;object-fit:cover;background:#fff}#sammiPan .tx{color:#f3e9ff;padding:12px 16px;font-size:16px;line-height:1.4;white-space:pre-wrap}#sammiPan .bt{padding:0 16px 14px;display:flex;justify-content:flex-end}#sammiPan button{background:#9b5de5;color:#fff;border:0;border-radius:10px;padding:8px 16px;font-size:15px;cursor:pointer}#sammiPan.hit .card{animation:smShake .35s}@keyframes smShake{25%{transform:translate(-6px,2px)}50%{transform:translate(5px,-3px)}75%{transform:translate(-3px,1px)}}`;
+      document.head.appendChild(st); }
+    return new Promise((res) => {
+      const el = document.createElement('div'); el.id = 'sammiPan'; el.setAttribute('data-noi18n', '');
+      el.innerHTML = `<div class="card"><img alt=""><div class="tx"></div><div class="bt"><button>💋 Kiss her</button></div></div>`;
+      document.body.appendChild(el); const img = el.querySelector('img'), tx = el.querySelector('.tx'), b = el.querySelector('button');
+      img.src = kiss; tx.textContent = setup;
+      b.onclick = () => { img.src = bp; el.classList.add('hit'); burp(size); tx.textContent = end; b.textContent = 'Continue'; b.onclick = () => { el.remove(); res(); }; };
+    });
+  }
+
+  /* ---------- 💕 the date ---------- */
+  const DATE_CD = 3;   // days between stream dates
+  // a big on-screen moment so you can't miss it (over the sit, doesn't block input)
+  function mouthBanner(title, sub, hit) {
+    try { let st = document.getElementById('sammiMouthCss'); if (!st) { st = document.createElement('style'); st.id = 'sammiMouthCss';
+        st.textContent = '#sammiMouth{position:fixed;inset:0;z-index:30000;pointer-events:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-family:inherit;animation:smIn .25s ease-out}' +
+          '#sammiMouth.hit{background:radial-gradient(ellipse at 50% 55%,rgba(120,200,60,.75),rgba(70,130,30,.55) 45%,rgba(30,60,10,.35) 80%);animation:smIn .15s ease-out,smPulse 2.8s ease-out forwards}' +
+          '#sammiMouth.warn{background:radial-gradient(ellipse at 50% 50%,transparent 40%,rgba(160,30,60,.35))}' +
+          '#sammiMouth b{font-size:clamp(34px,6vw,72px);font-weight:900;color:#fff;letter-spacing:.02em;text-shadow:0 0 18px rgba(60,120,20,.9),0 4px 0 #2d5a10,0 0 2px #000}' +
+          '#sammiMouth.warn b{text-shadow:0 0 16px rgba(200,40,80,.9),0 3px 0 #6a1030}' +
+          '#sammiMouth i{font-style:normal;font-size:clamp(14px,1.8vw,20px);color:#fff;background:rgba(0,0,0,.45);padding:6px 14px;border-radius:12px}' +
+          '#sammiMouth .em{position:absolute;bottom:-40px;font-size:28px;animation:smUp 2.6s ease-out forwards}' +
+          '@keyframes smIn{from{opacity:0;transform:scale(1.15)}to{opacity:1;transform:none}}' +
+          '@keyframes smPulse{0%{opacity:1}70%{opacity:.9}100%{opacity:0}}' +
+          '@keyframes smUp{to{transform:translateY(-110vh) rotate(20deg);opacity:0}}' +
+          '@keyframes smShake{0%,100%{translate:0 0}20%{translate:-9px 5px}40%{translate:8px -6px}60%{translate:-6px -4px}80%{translate:5px 6px}}' +
+          '.sammiShake{animation:smShake .5s linear 2}';
+        document.head.appendChild(st); }
+      const old = document.getElementById('sammiMouth'); if (old) old.remove();
+      const o = document.createElement('div'); o.id = 'sammiMouth'; o.className = hit ? 'hit' : 'warn';
+      o.innerHTML = `<b>${title}</b><i>${sub}</i>`;
+      if (hit) { const EM = ['💀', '🤢', '💸', '🔥', '😭', '💨', '🫡', '👑'];
+        for (let i = 0; i < 16; i++) { const e = document.createElement('span'); e.className = 'em'; e.textContent = EM[i % EM.length]; e.style.left = (4 + Math.random() * 90) + '%'; e.style.animationDelay = (Math.random() * .9) + 's'; o.appendChild(e); }
+        const z = document.getElementById('zk37'); if (z) { z.classList.remove('sammiShake'); void z.offsetWidth; z.classList.add('sammiShake'); } }
+      document.body.appendChild(o);
+      setTimeout(() => { try { o.remove(); } catch (e) {} }, hit ? 2900 : 3800);
+    } catch (e) {}
+  }
+  async function streamDate() {
+    try { S.sammiLastDate = S.day || 0; } catch (e) {}
+    const D = (S.sammiDate = S.sammiDate || { n: 0 }); D.n++; const first = D.n === 1;
+    window.__sammiDate = 1; window.__sammiAt = 'bar'; const loc0 = S.loc; S.loc = 'bar';
+    let chat = 5;   // chat's mood, 0–10: becomes the date rating
+    try {
+      try { G('renderAll')(); } catch (e) {}
+      say(first ? `Sammi meets you outside the bar in a purple varsity jacket, LED cat ears already glowing, phone clamped in a gimbal. She looks like she's about to be sick. "Okay. Okay. My first ever IRL stream. Outside. With a person." She turns the camera on you. "Chat, this is him. Be normal." Chat is not normal.`
+        : `Sammi's already at the bar, cat ears on, phone up. "Chat voted for a rematch," she says. "I told them it was my idea. Don't tell them it was my idea."`);
+      await next();
+      // 1) the bar
+      sayAs('Chat', rnd([`💬 "is that the CHAIR GUY??" · "he's taller than I thought" · "SAMMI HAS A LIFE??"`, `💬 "W date" · "bro looks nervous" · "ask him the question" · "SIT ON HIM"`]));
+      await next();
+      let i = await choose([`Wave at chat`, `Ignore the camera, talk to Sammi`, `Steal the phone and film her instead`]);
+      if (i === 0) { chat += 1; say(`Chat goes feral. "He WAVED." Sammi rolls her eyes so hard her cat ears flicker. "Don't encourage them."`); }
+      else if (i === 1) { chat += 0; delta(ID, 2); say(`You ask her about her week. She actually answers, then catches herself mid-sentence. "…Sorry, chat, he's boring me with feelings." She's smiling. (❤ +2)`); }
+      else { chat += 2; say(`You grab the gimbal and spin it round on her. Sammi's mortified, and chat is screaming. "GIVE IT BACK. Chat, don't LOOK at me." Chat looks. Chat looks a LOT.`); }
+      await next();
+      say(`Three drinks in, the donations start. Her phone reads them out loud in that robot voice.\n\n🔊 "Five dollars from xX_Gremlin_Xx: KISS HIM. (and burp)"`);
+      i = await choose([`Lean in for the kiss`, `"Chat can't make you do that."`]);
+      if (i === 0) { chat += 2; await burpPanel(`Sammi turns the camera on the two of you, closes her eyes and puckers up. "For the stream," she says. Chat loses its mind. She leans in for the kiss…`, `…and right as your lips meet: "BUUURP~!" Long, fizzy, cherry-cola-and-rum, straight into your mouth. The table next to you turns round. Chat spams 🐸🐸🐸. "Gotcha," she says, and kisses you properly anyway.`, 'big');
+        delta('sanity', -4); try { if (N()) N().add(6); } catch (e) {} say(`"Content," she says, wiping her mouth. "That's called content." (🧠 −4)`); }
+      else { chat -= 1; delta(ID, 1); say(`"Chat CAN'T make me do that," she agrees, out loud, for the stream. Then, ten seconds later, she leans in anyway.`); await next();
+        await burpPanel(`She tilts the phone away, puckers up, eyes half shut. A real kiss, off camera. Just for you…`, `…soft, sweet, and right at the end: "burp~." Small and warm, right into your mouth. She giggles. "That one's off the record."`, 'mid'); }
+      await next();
+      // 🍳 chat orders her food (each one makes the sit at the end harder; you can talk her out of it)
+      const FOODS = rnd([[0, 1], [0, 2], [1, 2]]).map(k => [
+        { ask: `💬 "does the bar have DEVILED EGGS??" · "deviled eggs for the chair" · "EGGS EGGS EGGS"`, yes: `They do. Sammi eats the whole plate on stream, six of them, one after the other, holding eye contact with you the entire time. Chat counts along. "Protein," she says.`, no: `"…Chat, I'm not eating eggs at a bar." Chat boos. She sneaks one anyway when they're not looking. Just one.`, gas: 1, smell: 1, tag: 'the deviled eggs' },
+        { ask: `💬 "chili cheese fries" · "with the BEANS" · "large. LARGE."`, yes: `A mountain of chili cheese fries arrives, beans and all. She finishes it, licks her fingers at the camera, and lets out a little burp that chat clips immediately.`, no: `"Chat, I'm wearing a WHITE top." She orders onion rings instead. Chat accepts the compromise. Mostly.`, gas: 1, smell: 0, tag: 'the chili beans' },
+        { ask: `💬 "PICKLED EGG" · "from the big jar on the bar" · "do it do it do it"`, yes: `The bartender fishes one out of the big murky jar behind the bar. Sammi eats it in two bites, gags a little, and then eats a second one out of spite. Chat is in tears.`, no: `She looks at the jar. The jar looks back. "No. Absolutely not. Chat, I have limits." Chat does not believe her.`, gas: 0, smell: 1, tag: 'the pickled eggs' }][k]);
+      window.__sammiFood = { gas: 0, smell: 0, tags: [] };
+      for (const f of FOODS) {
+        sayAs('Chat', f.ask); await next();
+        say(`Sammi looks at the menu. Then at you. "Chat's buying… should I?"`);
+        const a = await choose([`"Go on, eat it."`, `"Maybe don't."`]);
+        if (a === 0) { chat += 1; window.__sammiFood.gas += f.gas; window.__sammiFood.smell += f.smell; window.__sammiFood.tags.push(f.tag); say(f.yes); }
+        else say(f.no);
+        await next();
+      }
+      say(`Near the end she turns the camera off. For one whole minute, the first time all night. She just looks at you, a bit drunk, a bit pink.\n\n"…This is actually fun. Don't tell anyone." Then she flips it back on. "Okay, chat, we're going home. Not like that. Shut up."`);
+      delta(ID, 3); await next();
+
+      // 2) back at hers, in her pyjamas: chat rates the date
+      window.__sammiAt = null; window.__sammiDate = 0; S.loc = 'h_' + ID; S.night = ID;
+      try { G('renderAll')(); } catch (e) {}
+      chat = Math.max(1, Math.min(10, chat + Math.floor(Math.random() * 3)));
+      say(`Back at hers. She's changed into her tank top and sleep shorts in about four seconds, the stream's up on her big monitor and her headphones are back on. "Chat. Rate the date. One to ten. Be honest. Be NICE."`);
+      await next();
+      sayAs('Chat', `📊 POLL: Rate the date → ${chat}/10 · ${chat >= 8 ? '"W DATE" "marry him" "he waved 😭"' : chat >= 5 ? '"solid" "mid but cute" "the burp tho"' : '"he\'s trying" "ratio" "be nicer chat"'}`);
+      delta(ID, chat >= 8 ? 5 : chat >= 5 ? 3 : 1); await next();
+      say(`"Okay. Okay okay okay. New poll. What does the chair do next?" She's already sitting down. On you. You're the chair.`);
+      await next();
+      sayAs('Chat', `📊 POLL: "Gaming chair for one match" (58%) · "sniff test" (25%) · "FART IN HIS MOUTH" (17%)`); await next();
+      sayAs('Chat', `💬 "FART IN HIS MOUTH" · "FART IN HIS MOUTH" · "FART IN HIS MOUTH" · 📊 the poll flips: "FART IN HIS MOUTH" 71%`); await next();
+      // 3) consent, mid-stream
+      say(`Sammi mutes her mic. She leans down, out of frame, and for a second she's actually sober.\n\n"Hey. Chat's being chat. Is this okay? You can say no. I mean it."`);
+      const yes = (await choose([`"Yeah. Do it."`, `"No."`])) === 0;
+      if (yes) { say(`She unmutes. "Chat. He said yes." The chat explodes so hard the stream lags. She settles in, gets comfy, and puts the controller in her lap. "One match. Then we'll see."`); }
+      else { say(`She unmutes. "Chat, that's a no. Next poll." Someone types "boooo". She bans him. You both laugh. "One match," she says, settling in. "Normal one."`); }
+      await next();
+
+      // 4) the date sit: one match… and then the sub-train
+      const nExt = Math.max(1, Math.min(Math.round((CONFIG.sit.max - CONFIG.sit.base) / CONFIG.sit.step), 1 + Math.floor(tolLvl() / CONFIG.ext.per_tol) + Math.floor(Math.max(0, lungCap() - 100) / CONFIG.ext.per_lung)));
+      let extDone = 0, mouthDone = !yes, mouthWarn = false, iv = null, foodMsg = !(window.__sammiFood && window.__sammiFood.tags.length);
+      iv = setInterval(() => { try {
+          const Z = G('ZK'), P = window.__zkPriv; if (!Z || Z.done || !P || Z.phase !== 'sit') return;
+          if (!foodMsg && (P.sit || 0) >= 6) { foodMsg = true; try { G('zkMsg')(`🍳 ${window.__sammiFood.tags.join(' and ')} ${window.__sammiFood.tags.length > 1 ? 'have' : 'has'} arrived. Chat: 💬 "OH NO" "the EGGS" "he's done for" "F"`); } catch (e) {} }
+          if (!mouthDone && !mouthWarn && (P.sit || 0) >= 14) { mouthWarn = true;
+            try { G('zkWarn')(1); } catch (e) {}
+            try { G('zkMsg')(`⚠️ Sammi lifts up off you. Chat goes silent. She looks down, lines herself up over your face. "Open wide," she says. "3… 2…"`); } catch (e) {}
+            mouthBanner(`⚠️ Open wide…`, `Sammi's lining up over your mouth`, 0); }
+          if (!mouthDone && (P.sit || 0) >= 18) { mouthDone = true;   // the consented moment
+            mouthBanner(`💨 RIGHT IN THE MOUTH`, `She drops. It's huge, it's endless, and it all goes straight down. Lungs: 🟢 full`, 1);
+            const k = window.__zkDmg; window.__zkDmg = CONFIG.mouth.dmg; try { G('zkFart')(); } finally { window.__zkDmg = k; }
+            if (Z.lp51) Z.lp51.P = 100;
+            try { if (!(G('SET') || {}).infSan) S.sanity = Math.max(1, (S.sanity || 0) - CONFIG.mouth.sanity); } catch (e) {}
+            try { if (N()) N().add(CONFIG.mouth.nausea); } catch (e) {}
+            try { G('zkMsg')(`🛑 She lifts, lines up, and drops: right over your open mouth. It's huge. It's endless. Your lungs go green to the bottom. Chat: 💬 "HE TOOK IT" "LEGEND" "clip it clip it clip it" 💸💸💸`); } catch (e) {} }
+          if (extDone < nExt && (P.sit || 0) >= P.limit - 3) { extDone++; P.limit += CONFIG.sit.step;
+            try { G('zkMsg')(rnd([`🔊 "+10 s! xX_Gremlin_Xx: KEEP GOING" · Sammi: "…chat says one more round. Sorry. Not sorry."`, `🔊 "SUB TRAIN! +10 seconds!" · Sammi doesn't even look down. "You heard 'em."`, `🔊 "+10 s: 'the chair can take it'" · Sammi pats your head without looking. "Chair can take it."`, `🔊 "+10 s from a mod" · "Even the MODS are on it. Unbelievable."`])); } catch (e) {}
+            try { G('zk41Tag')(`⏱️ +${CONFIG.sit.step} s (now ${Math.round(P.limit)} s)${binding() ? ' · you agreed to keep sitting' : ''}`, 'bad'); } catch (e) {} }
+        } catch (e) {} }, 100);
+      let r = null;
+      try { r = await G('v433sit')(ID, 'h_' + ID, { src: 'sammidate', limit: CONFIG.sit.base, title: '🎮 Sammi: one match (chat is watching)', intro: `Sammi sits down on you like you're her gaming chair, controller in hand, chat on the big screen. "One match," she says. Chat has other ideas. ${binding() ? 'You agreed to keep sitting: she won\'t get up until chat\'s timer runs out.' : 'Tap out any time (Esc). Chat will boo.'}` }); }
+      finally { clearInterval(iv); window.__sammiFood = null; }
+      if (S.ended) return { mins: 0 };
+      const won = !!(r && r.win);
+      // 5) the payout
+      const cut = CONFIG.pay.base + CONFIG.pay.perExt * (won ? extDone : Math.max(0, extDone - 1));
+      say(won ? `The match ends. The timer ends. Chat goes absolutely insane. Sammi gets up, finally, and looks down at you, wrecked on her floor. "${extDone}… ${extDone} extensions. Chat, he did ALL of them." She's grinning like she won a tournament. "You're in the stream title tomorrow. Non-negotiable."`
+        : (window.__zkLast || {}).cr ? `Everything goes dark somewhere in the sub-train. You come round on her floor with Sammi fanning you with a mousepad and chat, for once in its life, completely silent. "…Chat, he's okay. He's okay." Then, quieter, to you: "Don't do that to me." She doesn't end the stream, but she does turn the camera to the wall.`
+        : `You tap out. Chat boos like it's a sports bar. Sammi gets up right away. "Chat, shut up, he did great." She hands you a cold energy drink. "You did great. Chat's just greedy."`);
+      delta(ID, (yes ? CONFIG.hearts.yes : CONFIG.hearts.no) + CONFIG.hearts.perExt * extDone);
+      await next();
+      say(`She checks the donations and whistles. "Okay, chair. Your cut's ${cut} m. You earned it."`);
+      i = await choose([`"I'll take it."`, `"Keep it. It's your stream."`]);
+      if (i === 0) { try { S.money = (S.money || 0) + cut; } catch (e) {} say(`"Good. You earned it, chair." She transfers it before you can change your mind. (💰 +${cut} m)`); }
+      else { delta(ID, CONFIG.hearts.keep); say(`She goes quiet and pink. "…Shut up. Fine." She looks at the screen, not at you. "But I'm buying the energy drinks next time." (❤ +${CONFIG.hearts.keep})`); }
+      await next();
+      S.flags = S.flags || {}; S.flags[ID + '_date'] = 1;
+    } catch (e) { warn('date', e); }
+    finally { window.__sammiDate = 0; window.__sammiAt = null; if (S.loc === 'bar') S.loc = loc0; }
+    return { mins: 240 };
+  }
+
+  /* ---------- hooks ---------- */
+  let tries = 0;
+  (function install() {
+    const ok = typeof G('dateEv') === 'function' && typeof G('whereAt') === 'function' && typeof G('outfitOf') === 'function' && G('GIRLS') && G('GIRLS')[ID] && installArt();
+    if (!ok) { if (tries++ < 120) setTimeout(install, 500); return; }
+    // the game's 💕 date button (❤80 + a 📱 permit) runs her stream date
+    const _de = G('dateEv'); window.__sammiDateEv = function (g) { if (g === ID) { try { if (S.inv && S.inv.pozwolenie > 0) S.inv.pozwolenie--; } catch (e) {} return streamDate(); } return _de.apply(this, arguments); }; (0, eval)('dateEv=window.__sammiDateEv');
+    // she's at the bar with you during the date, in her date outfit
+    const _w = G('whereAt'); window.__sammiWhere = function (g) { if (g === ID && window.__sammiAt) return window.__sammiAt; return _w.apply(this, arguments); }; (0, eval)('whereAt=window.__sammiWhere');
+    const _of = G('outfitOf'); window.__sammiDateOf = function (g) { if (g === ID && window.__sammiDate && G('IMG')['fb_' + ID + '_date']) return 'date'; return _of.apply(this, arguments); }; (0, eval)('outfitOf=window.__sammiDateOf');
+    const _ss = G('sleepScene'); if (typeof _ss === 'function') { window.__sammiSleep = function (g) { if (g === ID) hygFix(); return _ss.apply(this, arguments); }; (0, eval)('sleepScene=window.__sammiSleep'); }
+    // after the first date: another one at her flat in the evening (needs a 📱 permit)
+    const _ra = G('renderActions'); window.__sammiDateRA = function () { const r0 = _ra.apply(this, arguments);
+      try { if (!hasS() || S.ended || S.loc !== 'h_' + ID || !(S.flags && S.flags[ID + '_date'])) return r0; const box = document.getElementById('actions'); if (!box || document.getElementById('aSammiDate')) return r0;
+        const h = (S.min || 0) / 60, permit = !!(S.inv && S.inv.pozwolenie > 0), d = S.daily || {};
+        if (h < 18 || h >= 22 || d.sammiDate || !G('present')(ID)) return r0;
+        const wait = DATE_CD - ((S.day || 0) - (S.sammiLastDate != null ? S.sammiLastDate : -99));
+        const b = document.createElement('button'); b.id = 'aSammiDate'; b.className = 'act'; b.setAttribute('data-noi18n', '');
+        b.textContent = wait > 0 ? `📱 Another IRL stream date (she's free again in ${wait} day${wait > 1 ? 's' : ''})` : permit ? '📱 Another IRL stream date (bar → hers)' : '📱 Another IRL stream date (needs 📱 a date permit)'; b.disabled = !permit || wait > 0;
+        b.onclick = () => G('act')(async () => { (S.daily = S.daily || {}).sammiDate = 1; try { S.inv.pozwolenie--; } catch (e) {} return streamDate(); }, 0); box.appendChild(b); } catch (e) {}
+      return r0; }; (0, eval)('renderActions=window.__sammiDateRA');
+    try { const OUTN = G('OUTN'); if (OUTN && !OUTN.date) OUTN.date = '💕 Date night'; } catch (e) {}
+    const _c = G('cond'); if (typeof _c === 'function') { window.__sammiCond = function (g) { const r = _c.apply(this, arguments);
+        try { const F = window.__sammiFood; if (g === ID && F && r) { const o = Object.assign({}, r); o.gas = Math.min(5, (o.gas || 0) + F.gas); o.smell = Math.min(4, (o.smell || 0) + F.smell); return o; } } catch (e) {}
+        return r; }; (0, eval)('cond=window.__sammiCond'); }
+    window.SAMMI_DATE = { streamDate, CONFIG };
+  })();
+})();

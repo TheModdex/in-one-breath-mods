@@ -5,7 +5,7 @@
   "name": "Sammi",
   "author": "festive4448",
   "authorDiscord": "festive4448",
-  "version": "2026.12.14",
+  "version": "2026.12.21",
   "gameMin": "52.0",
   "testedOn": [
     "v52.0x"
@@ -14,7 +14,7 @@
   "targets": [
     "main"
   ],
-  "description": "Adds Sammi, a streamer, as a new dating character with her own schedule, scenes and pictures.",
+  "description": "Adds Sammi, a streamer, as a new dating character with her own schedule, scenes, date night event, sleepover bed art and pictures.",
   "tags": [
     "dating",
     "character",
@@ -30,8 +30,8 @@
       "targets": [
         "main"
       ],
-      "sha256": "8d32c53ea2d01cb91d8844a0f0ea8ae74902e4b19d145a6a9b8330bcf37382d2",
-      "size": 1459244
+      "sha256": "c894b372a6ff62af59cdf20f6b300b93dfb9d1ddde60bfac3dea1cf85148bec6",
+      "size": 2324140
     },
     {
       "path": "mods/sammi/sammi_mod.js",
@@ -39,16 +39,16 @@
       "targets": [
         "main"
       ],
-      "sha256": "96bba733cef440ad44b456ec0537a900616d23d527156a55e01ba07c4a61a196",
-      "size": 78581
+      "sha256": "387df9c7a579e43bbcac9eb0371babc34bb1c73b19f967dcd8b02df16ac45a31",
+      "size": 104744
     }
   ],
-  "size": 1537825,
+  "size": 2428884,
   "source": "https://discord.com/channels/1568321933768921212/1575127335169171567",
   "sourceMessage": "https://discord.com/channels/1568321933768921212/1575127335169171567/1575127335169171567",
   "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
   "saveNotes": "Saves made with Sammi keep her progress; if you remove the mod, her saved data is simply unused.",
-  "releasedAt": "2026-12-14T14:02:36+01:00",
+  "releasedAt": "2026-12-21T17:12:03+01:00",
   "addedAt": "2026-12-14T15:53:41+01:00",
   "cover": "mods/sammi/cover.png",
   "focus": "50% 0%",

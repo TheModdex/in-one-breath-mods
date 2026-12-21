@@ -5,7 +5,7 @@
   "name": "Scarlet",
   "author": "festive4448",
   "authorDiscord": "festive4448",
-  "version": "2026.12.14",
+  "version": "2026.12.21",
   "gameMin": "52.0",
   "testedOn": [
     "v52.0x"
@@ -14,7 +14,7 @@
   "targets": [
     "main"
   ],
-  "description": "Adds Scarlet, 30, a rude, self-centred and entitled customer who turns up only in the Living Chair job.",
+  "description": "Adds Scarlet, 30, a rude, self-centred and entitled customer who turns up only in the Living Chair job, plus sleepover bed art and sleep lines.",
   "tags": [
     "living-chair",
     "character"
@@ -29,8 +29,8 @@
       "targets": [
         "main"
       ],
-      "sha256": "807026fdfcbd25e18f4524bb9ceff233ecca54cd29b4a614d87c06113a0d7c90",
-      "size": 1617901
+      "sha256": "cc503260d54abc9d7f87aeabde7f907493e9c84d54ab940e2b3a88f72628ff2b",
+      "size": 1785091
     },
     {
       "path": "mods/scarlet/scarlet_mod.js",
@@ -38,16 +38,16 @@
       "targets": [
         "main"
       ],
-      "sha256": "a9a2b04155e07d98cd6601e8f6972fbd6839399880b604ee6e42c0d5d6a9d4c9",
-      "size": 99892
+      "sha256": "d53b75ad258c6641fbf570a766641e550bfb08d33c55ec10cdf3d267694e8a71",
+      "size": 102738
     }
   ],
-  "size": 1717793,
+  "size": 1887829,
   "source": "https://discord.com/channels/1568321933768921212/1576683314796953660",
   "sourceMessage": "https://discord.com/channels/1568321933768921212/1576683314796953660/1576683314796953660",
   "license": "Copied from the public In One Breath Discord with credit to the author. Taken down on request.",
   "saveNotes": "Existing saves work.",
-  "releasedAt": "2026-12-14T14:02:36+01:00",
+  "releasedAt": "2026-12-21T17:12:03+01:00",
   "addedAt": "2026-12-14T15:53:41+01:00",
   "cover": "mods/scarlet/cover.png",
   "focus": "50% 12%",
