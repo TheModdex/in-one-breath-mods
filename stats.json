@@ -300,6 +300,11 @@
   "skunk-spray": {
    "comments": [
     {
+     "name": "Goombots",
+     "text": "i must be doing something wrong, I havent been able to get the mod to load into the game in any browser",
+     "ts": "2026-12-21T23:15:36.970000+00:00"
+    },
+    {
      "name": "Anon1495",
      "text": "I'm still thinking it up, I was thinking of the main girls that would have some special dialogue lines or event if you see them under the spray effect",
      "ts": "2026-12-14T15:07:35.399000+00:00"
@@ -315,7 +320,7 @@
    "reactions": {
     "🔥": 4
    },
-   "replies": 3,
+   "replies": 4,
    "thread": "1582005578580893876",
    "title": "Skunk Mod",
    "url": "https://discord.com/channels/1568321933768921212/1582005578580893876"
@@ -350,5 +355,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-21T18:24:25Z"
+ "updated": "2026-12-21T23:24:12Z"
 }
