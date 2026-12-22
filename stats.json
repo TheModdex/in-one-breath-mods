@@ -119,6 +119,11 @@
   "naruto-girls": {
    "comments": [
     {
+     "name": "lere2s2",
+     "text": "I had the same issue, specifically in the Living Chair minigame. I completely re-downloaded the game from itch.io, and that fixed it. There’s also another problem I haven’t found a solution for: for…",
+     "ts": "2026-12-22T04:39:31.871000+00:00"
+    },
+    {
      "name": "EloteTrash",
      "text": "idk if its just me but the minigames for the dateable girls don't work. you just lay there and nothing happens. Any fix for this?",
      "ts": "2026-12-22T01:51:50.550000+00:00"
@@ -127,11 +132,6 @@
      "name": "Ikiki",
      "text": "Can you submit this for me? With this attached image as the cover?",
      "ts": "2026-12-20T16:13:45.001000+00:00"
-    },
-    {
-     "name": "Ikiki",
-     "text": "Some sneak peeks of what you can expect from the living chair mode~!",
-     "ts": "2026-12-20T16:11:53.484000+00:00"
     }
    ],
    "likes": 13,
@@ -139,7 +139,7 @@
    "reactions": {
     "🔥": 13
    },
-   "replies": 8,
+   "replies": 9,
    "thread": "1584239128533274725",
    "title": "Naruto Girls Mod",
    "url": "https://discord.com/channels/1568321933768921212/1584239128533274725"
@@ -350,5 +350,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-22T01:57:07Z"
+ "updated": "2026-12-22T04:53:00Z"
 }
