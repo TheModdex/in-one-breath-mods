@@ -147,17 +147,27 @@
   "pyjamas": {
    "comments": [
     {
+     "name": "히드",
+     "text": "실수로 다 덮어쓰긴 했는데 로딩이 꼬이진 않았어. pyjamas도 적용이 됐고. 근데 이제 애들 파자마는 어떻게 봐?",
+     "ts": "2026-12-22T07:22:54.303000+00:00"
+    },
+    {
+     "name": "히드",
+     "text": "지금 자리에 있어? 이 모드도 똑같이 적용하면 될까?",
+     "ts": "2026-12-22T07:15:17.187000+00:00"
+    },
+    {
      "name": "festive4448",
      "text": "Maeve, can you update my mods in the mods thing",
      "ts": "2026-12-21T16:12:33.336000+00:00"
     }
    ],
-   "likes": 2,
+   "likes": 3,
    "reactionImg": {},
    "reactions": {
-    "❤️": 2
+    "❤️": 3
    },
-   "replies": 3,
+   "replies": 6,
    "thread": "1584604373990768771",
    "title": "PJs and date night for Sammi and Victoria (with the date voucher)",
    "url": "https://discord.com/channels/1568321933768921212/1584604373990768771"
@@ -351,5 +361,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-22T06:23:40Z"
+ "updated": "2026-12-22T07:24:04Z"
 }
