@@ -119,6 +119,11 @@
   "naruto-girls": {
    "comments": [
     {
+     "name": "EloteTrash",
+     "text": "idk if its just me but the minigames for the dateable girls don't work. you just lay there and nothing happens. Any fix for this?",
+     "ts": "2026-12-22T01:51:50.550000+00:00"
+    },
+    {
      "name": "Ikiki",
      "text": "Can you submit this for me? With this attached image as the cover?",
      "ts": "2026-12-20T16:13:45.001000+00:00"
@@ -127,11 +132,6 @@
      "name": "Ikiki",
      "text": "Some sneak peeks of what you can expect from the living chair mode~!",
      "ts": "2026-12-20T16:11:53.484000+00:00"
-    },
-    {
-     "name": "Ikiki",
-     "text": "and Sakura's misson outfit as well",
-     "ts": "2026-12-20T16:04:26.775000+00:00"
     }
    ],
    "likes": 13,
@@ -139,7 +139,7 @@
    "reactions": {
     "🔥": 13
    },
-   "replies": 7,
+   "replies": 8,
    "thread": "1584239128533274725",
    "title": "Naruto Girls Mod",
    "url": "https://discord.com/channels/1568321933768921212/1584239128533274725"
@@ -300,11 +300,6 @@
   "skunk-spray": {
    "comments": [
     {
-     "name": "Goombots",
-     "text": "i must be doing something wrong, I havent been able to get the mod to load into the game in any browser",
-     "ts": "2026-12-21T23:15:36.970000+00:00"
-    },
-    {
      "name": "Anon1495",
      "text": "I'm still thinking it up, I was thinking of the main girls that would have some special dialogue lines or event if you see them under the spray effect",
      "ts": "2026-12-14T15:07:35.399000+00:00"
@@ -320,7 +315,7 @@
    "reactions": {
     "🔥": 4
    },
-   "replies": 4,
+   "replies": 3,
    "thread": "1582005578580893876",
    "title": "Skunk Mod",
    "url": "https://discord.com/channels/1568321933768921212/1582005578580893876"
@@ -355,5 +350,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-21T23:24:12Z"
+ "updated": "2026-12-22T01:57:07Z"
 }
