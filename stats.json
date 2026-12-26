@@ -147,6 +147,11 @@
   "pyjamas": {
    "comments": [
     {
+     "name": "koob",
+     "text": "There may be an issue with the vent locations for all characters.",
+     "ts": "2026-12-26T16:43:15.685000+00:00"
+    },
+    {
      "name": "히드",
      "text": "혹시 모드랑은 다른 질문인데, 유키는 아무리 호감도를 올려도 집 주소를 알아낼 수가 없어. 유키의 집은 어떻게 갈 수 있을까?",
      "ts": "2026-12-22T07:47:23.102000+00:00"
@@ -155,11 +160,6 @@
      "name": "히드",
      "text": "잠깐만 이러니까 mods.jr 덮어쓴 게 문제가 돼서 Sammi가 로드가 안 됐어 한 번만 더 도와주라",
      "ts": "2026-12-22T07:40:07.865000+00:00"
-    },
-    {
-     "name": "히드",
-     "text": "헐 ㅋㅋ 나 바본가 봐 예전 폴더 파일 열어놓고 안 된다고 징징거렸던 거네 고마워",
-     "ts": "2026-12-22T07:37:53.091000+00:00"
     }
    ],
    "likes": 3,
@@ -167,7 +167,7 @@
    "reactions": {
     "❤️": 3
    },
-   "replies": 19,
+   "replies": 20,
    "thread": "1584604373990768771",
    "title": "PJs and date night for Sammi and Victoria (with the date voucher)",
    "url": "https://discord.com/channels/1568321933768921212/1584604373990768771"
@@ -361,5 +361,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-24T21:24:44Z"
+ "updated": "2026-12-26T16:56:39Z"
 }
