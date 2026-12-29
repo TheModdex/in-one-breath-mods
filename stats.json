@@ -48,12 +48,12 @@
      "ts": "2026-11-28T18:38:33.368000+00:00"
     }
    ],
-   "likes": 7,
+   "likes": 8,
    "reactionImg": {
     ":BowHeart:": "https://cdn.discordapp.com/emojis/824794762833166366.gif?size=32"
    },
    "reactions": {
-    ":BowHeart:": 7
+    ":BowHeart:": 8
    },
    "replies": 10,
    "thread": "1575258394368016464",
@@ -78,10 +78,10 @@
      "ts": "2026-12-05T12:28:07.980000+00:00"
     }
    ],
-   "likes": 1,
+   "likes": 2,
    "reactionImg": {},
    "reactions": {
-    "❤️": 1
+    "❤️": 2
    },
    "replies": 6,
    "thread": "1578743558800932975",
@@ -134,10 +134,10 @@
      "ts": "2026-12-22T15:36:47.366000+00:00"
     }
    ],
-   "likes": 14,
+   "likes": 15,
    "reactionImg": {},
    "reactions": {
-    "🔥": 14
+    "🔥": 15
    },
    "replies": 16,
    "thread": "1584239128533274725",
@@ -361,5 +361,5 @@
   }
  },
  "schema": 1,
- "updated": "2026-12-28T17:53:29Z"
+ "updated": "2026-12-29T03:28:20Z"
 }
